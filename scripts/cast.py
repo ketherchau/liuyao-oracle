@@ -3,11 +3,11 @@
 
   cast.py                  cast now
   cast.py --lines 789876   use lines the user tossed themselves, 初爻 first
-  cast.py --html out.html  also write the app showing this reading (--lang, --question, --translate tr.json)
+  cast.py --lang en        English meanings (any non-Chinese tag); default is Traditional Chinese
   cast.py --svg out.svg    also write an image card
   cast.py --test           self-check
 """
-import argparse, html, json, pathlib, secrets
+import argparse, html, json, pathlib, re, secrets
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "references" / "hexagrams.json").read_text("utf-8"))
@@ -31,11 +31,21 @@ def toss() -> int:
     return sum(2 + secrets.randbelow(2) for _ in range(3))  # 6..9
 
 
-def read(lines: list[int]) -> dict:
+def localised(h: dict) -> dict:
+    """The hexagram with its English meanings in place of the Chinese ones."""
+    e = h["en_text"]
+    out = {**h, **{k: e[k] for k in ("keyword", "summary", "advice")}, "lines": [[l[0], m] for l, m in zip(h["lines"], e["lines"])]}
+    if "yong" in h:
+        out["yong"] = [h["yong"][0], e["yong"]]
+    return out
+
+
+def read(lines: list[int], lang: str = "zh") -> dict:
     yang = "".join(str(v % 2) for v in lines)
     moving = [i for i, v in enumerate(lines) if v in (6, 9)]
     after = "".join(str(int(b) ^ (i in moving)) for i, b in enumerate(yang))
-    primary, changed = DATA[yang], DATA[after] if moving else None
+    pick = (lambda h: h) if lang.lower().startswith("zh") else localised
+    primary, changed = pick(DATA[yang]), pick(DATA[after]) if moving else None
     still = [i for i in range(6) if i not in moving]
 
     def whole(h: dict, side: str, role: str) -> dict:
@@ -79,12 +89,6 @@ def read(lines: list[int]) -> dict:
     }
 
 
-def write_html(path: str, preset: dict) -> None:
-    app = (ROOT / "assets" / "oracle-app.html").read_text("utf-8")
-    js = json.dumps(preset, ensure_ascii=False).replace("<", "\\u003c")  # the question is user text
-    pathlib.Path(path).write_text(app.replace("/*PRESET*/null", js, 1), "utf-8")
-
-
 def svg_card(r: dict) -> str:
     def text(y: int, size: int, color: str, s: str) -> str:
         return f'<text x="360" y="{y}" font-size="{size}" fill="{color}" text-anchor="middle">{html.escape(s)}</text>'
@@ -118,6 +122,13 @@ def test() -> None:
     assert [f["line"] for f in read([9, 9, 9, 9, 7, 7])["focus"]] == ["九五", "上九"]
     assert max(len(h["guaci"]) for h in DATA.values()) <= 52  # the card has room for two lines
     assert svg_card(read([9] * 6)).endswith("</svg>")
+    cases = re.findall(r"^\| ([6-9]{6}) \| (\S+) \| (\S+) \| (.+?) \|$", (ROOT / "SKILL.md").read_text("utf-8"), re.M)
+    assert len(cases) == 9, "check cases missing from SKILL.md"
+    for code, name, changed, texts in cases:  # the table agents test their apps against
+        r = read([int(d) for d in code])
+        got = ", ".join(f'{f["from"]} {f.get("line", "卦辭")}' for f in r["focus"])
+        assert (r["primary"]["name"], r["changed"]["name"] if r["changed"] else "-", got) == (name, changed, texts), code
+    assert read([9] * 6, "en")["focus"][0]["plain"] == DATA["111111"]["en_text"]["yong"]
     print("ok: all 4096 casts")
 
 
@@ -125,11 +136,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--lines", help="six digits 6-9, 初爻 first")
     ap.add_argument("--test", action="store_true")
-    ap.add_argument("--html", help="write the app, showing this reading, to this file")
     ap.add_argument("--svg", help="write an image card to this file")
-    ap.add_argument("--lang", default="", help="user's language for --html, e.g. ja, fr, zh-TW")
-    ap.add_argument("--question", default="")
-    ap.add_argument("--translate", help="JSON file: keyword, summary, advice, focus[] in the user's language")
+    ap.add_argument("--lang", default="zh", help="reader's language tag, e.g. zh-TW, en, fr")
     a = ap.parse_args()
     if a.test:
         test()
@@ -137,10 +145,7 @@ if __name__ == "__main__":
         if a.lines is not None and (len(a.lines) != 6 or set(a.lines) - set("6789")):
             ap.error("--lines needs six digits, each 6, 7, 8 or 9")
         lines = [int(c) for c in a.lines] if a.lines else [toss() for _ in range(6)]
-        result = read(lines)
-        if a.html:
-            tr = json.loads(pathlib.Path(a.translate).read_text("utf-8")) if a.translate else None
-            write_html(a.html, {"code": result["code"], "lang": a.lang, "question": a.question, "tr": tr})
+        result = read(lines, a.lang)
         if a.svg:
             pathlib.Path(a.svg).write_text(svg_card(result), "utf-8")
         print(json.dumps(result, ensure_ascii=False, indent=1))

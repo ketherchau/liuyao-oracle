@@ -23,9 +23,9 @@ L["en"] = ["English", "The I Ching oracle game for your AI agent.", "Ask a quest
 "App menus change. The Claude steps follow Anthropic's documentation; we have not yet tested the other apps ourselves.", "Then say",
 "How it works", "You hold a question in mind.", "Three coins are tossed six times, building the hexagram from the bottom line up.",
 "Moving lines turn it into a second hexagram, and 朱熹's rule picks which texts to read.", "Your agent explains them for your question.",
-"Languages", "The skill tells your agent to answer in your language, keeping 卦辭 and 爻辭 in the original Chinese with a translation. The app's buttons come in ten languages; its built-in explanations are Traditional Chinese unless your agent supplies translations.",
+"Languages", "The skill tells your agent to answer in your language, keeping 卦辭 and 爻辭 in the original Chinese with a translation.",
 "Development", "Privacy and limits",
-"The script and the app make no network requests. Your agent's provider sees your chat as usual. The full-reading link sends only the six digits of the cast to oracle-prediction.vercel.app, and only if you open it.",
+"The script makes no network requests. Your agent's provider sees your chat as usual. The full-reading link sends only the six digits of the cast to oracle-prediction.vercel.app, and only if you open it.",
 "For reflection and entertainment, not medical, legal or financial advice.", "License"]
 
 L["zh-TW"] = ["繁體中文", "給你的 AI 助理的易經占卜遊戲。", "問一件事，擲三枚銅錢，一起解卦。",
@@ -41,9 +41,9 @@ L["zh-TW"] = ["繁體中文", "給你的 AI 助理的易經占卜遊戲。", "�
 "把儲存庫連結傳給它，請它安裝這個 skill", "Claude Code、Codex、Cursor 等",
 "各應用的選單可能變動。Claude 的步驟依 Anthropic 官方文件；其他應用我們尚未親自測試。", "然後說",
 "運作方式", "默念你的問題。", "三枚銅錢擲六次，由初爻向上成卦。", "動爻生出之卦，依朱熹的方法決定讀哪些卦爻辭。", "助理就你的問題加以解說。",
-"語言", "skill 要求助理用你的語言回答，卦辭與爻辭保留中文原文。應用介面支援十種語言；內建白話解說為繁體中文，其他語言由助理提供翻譯。",
+"語言", "skill 要求助理用你的語言回答，卦辭與爻辭保留中文原文。",
 "開發", "隱私與限制",
-"腳本與應用不會連網。助理的服務商照常看得到對話內容。只有當你點開「完整解讀」時，六位卦碼才會送到 oracle-prediction.vercel.app。",
+"腳本不會連網。助理的服務商照常看得到對話內容。只有當你點開「完整解讀」時，六位卦碼才會送到 oracle-prediction.vercel.app。",
 "僅供反思與娛樂，並非醫療、法律或財務意見。", "授權"]
 
 L["zh-CN"] = ["简体中文", "给你的 AI 助理的易经占卜游戏。", "问一件事，掷三枚铜钱，一起解卦。",
@@ -59,9 +59,9 @@ L["zh-CN"] = ["简体中文", "给你的 AI 助理的易经占卜游戏。", "�
 "把仓库链接发给它，请它安装这个 skill", "Claude Code、Codex、Cursor 等",
 "各应用的菜单可能变化。Claude 的步骤依据 Anthropic 官方文档；其他应用我们尚未亲自测试。", "然后说",
 "工作原理", "默念你的问题。", "三枚铜钱掷六次，从初爻向上成卦。", "动爻生出之卦，按朱熹的方法决定读哪些卦爻辞。", "助理针对你的问题加以解说。",
-"语言", "skill 要求助理用你的语言回答，卦辞与爻辞保留中文原文。应用界面支持十种语言；内置白话解说为繁体中文，其他语言由助理提供翻译。",
+"语言", "skill 要求助理用你的语言回答，卦辞与爻辞保留中文原文。",
 "开发", "隐私与限制",
-"脚本与应用不会联网。助理的服务商照常能看到对话内容。只有当你打开“完整解读”时，六位卦码才会发送到 oracle-prediction.vercel.app。",
+"脚本不会联网。助理的服务商照常能看到对话内容。只有当你打开“完整解读”时，六位卦码才会发送到 oracle-prediction.vercel.app。",
 "仅供反思与娱乐，并非医疗、法律或财务意见。", "许可证"]
 
 L["ja"] = ["日本語", "AI エージェントで遊ぶ易占いゲーム。", "問いを立て、硬貨を三枚投げ、卦を一緒に読みます。",
@@ -77,9 +77,9 @@ L["ja"] = ["日本語", "AI エージェントで遊ぶ易占いゲーム。", "
 "リポジトリの URL を送り、このスキルを入れてと頼む", "Claude Code、Codex、Cursor など",
 "各アプリのメニューは変わることがあります。Claude の手順は Anthropic の公式文書に基づきます。他のアプリは未検証です。", "そして話しかけます",
 "仕組み", "問いを心に念じます。", "三枚の硬貨を六回投げ、下の爻から卦を組み立てます。", "変爻があれば之卦ができ、朱熹の方法で読む辞を決めます。", "エージェントがあなたの問いに沿って説明します。",
-"言語", "スキルはエージェントにあなたの言語で答えるよう指示し、卦辞と爻辞は漢文の原文と訳で示します。アプリの操作表示は10言語対応、内蔵の解説は繁体字中国語で、他の言語はエージェントが訳を渡します。",
+"言語", "スキルはエージェントにあなたの言語で答えるよう指示し、卦辞と爻辞は漢文の原文と訳で示します。",
 "開発", "プライバシーと注意",
-"スクリプトとアプリは通信しません。会話はいつも通りエージェントの提供元に見えます。「詳しい解説」を開いた場合のみ、卦の6桁の番号が oracle-prediction.vercel.app に送られます。",
+"スクリプトは通信しません。会話はいつも通りエージェントの提供元に見えます。「詳しい解説」を開いた場合のみ、卦の6桁の番号が oracle-prediction.vercel.app に送られます。",
 "内省と娯楽のためのもので、医療・法律・金融の助言ではありません。", "ライセンス"]
 
 L["ko"] = ["한국어", "AI 에이전트와 함께하는 주역 점 게임.", "질문하고, 동전 세 개를 던지고, 괘를 함께 읽습니다.",
@@ -95,9 +95,9 @@ L["ko"] = ["한국어", "AI 에이전트와 함께하는 주역 점 게임.", "�
 "저장소 링크를 보내고 이 스킬을 설치해 달라고 하기", "Claude Code, Codex, Cursor 등",
 "앱 메뉴는 바뀔 수 있습니다. Claude 절차는 Anthropic 문서를 따랐고, 다른 앱은 아직 직접 시험하지 않았습니다.", "그런 다음 말하세요",
 "작동 방식", "마음속에 질문을 떠올립니다.", "동전 세 개를 여섯 번 던져 아래 효부터 괘를 만듭니다.", "동효가 있으면 지괘가 생기고, 주희의 방법으로 읽을 글을 정합니다.", "에이전트가 당신의 질문에 맞춰 설명합니다.",
-"언어", "스킬은 에이전트가 당신의 언어로 답하게 하며, 괘사와 효사는 한문 원문과 번역을 함께 보여 줍니다. 앱의 버튼은 10개 언어를 지원하고, 내장 해설은 번체 중국어이며 다른 언어는 에이전트가 번역을 넣습니다.",
+"언어", "스킬은 에이전트가 당신의 언어로 답하게 하며, 괘사와 효사는 한문 원문과 번역을 함께 보여 줍니다.",
 "개발", "개인정보와 한계",
-"스크립트와 앱은 네트워크를 사용하지 않습니다. 대화는 평소처럼 에이전트 제공사에게 보입니다. 전체 풀이 링크를 열 때만 괘의 여섯 자리 숫자가 oracle-prediction.vercel.app으로 전송됩니다.",
+"스크립트는 네트워크를 사용하지 않습니다. 대화는 평소처럼 에이전트 제공사에게 보입니다. 전체 풀이 링크를 열 때만 괘의 여섯 자리 숫자가 oracle-prediction.vercel.app으로 전송됩니다.",
 "성찰과 재미를 위한 것이며 의료, 법률, 금융 조언이 아닙니다.", "라이선스"]
 
 L["es"] = ["Español", "El juego del oráculo del I Ching para tu agente de IA.", "Haz una pregunta, lanza tres monedas y lean juntos el hexagrama.",
@@ -114,9 +114,9 @@ L["es"] = ["Español", "El juego del oráculo del I Ching para tu agente de IA."
 "Los menús cambian. Los pasos de Claude siguen la documentación de Anthropic; las otras apps aún no las hemos probado.", "Luego di",
 "Cómo funciona", "Ten tu pregunta presente.", "Se lanzan tres monedas seis veces y el hexagrama se forma de abajo arriba.",
 "Las líneas móviles dan un segundo hexagrama y la regla de Zhu Xi decide qué textos leer.", "Tu agente los explica según tu pregunta.",
-"Idiomas", "La skill pide al agente responder en tu idioma, con los textos originales en chino y su traducción. Los botones de la app están en diez idiomas; sus explicaciones incluidas están en chino tradicional salvo que el agente aporte traducciones.",
+"Idiomas", "La skill pide al agente responder en tu idioma, con los textos originales en chino y su traducción.",
 "Desarrollo", "Privacidad y límites",
-"El script y la app no usan la red. El proveedor de tu agente ve el chat como siempre. Solo si abres la lectura completa se envían los seis dígitos de la tirada a oracle-prediction.vercel.app.",
+"El script no usa la red. El proveedor de tu agente ve el chat como siempre. Solo si abres la lectura completa se envían los seis dígitos de la tirada a oracle-prediction.vercel.app.",
 "Para reflexionar y entretenerse; no es consejo médico, legal ni financiero.", "Licencia"]
 
 L["fr"] = ["Français", "Le jeu-oracle du Yi Jing pour votre agent IA.", "Posez une question, lancez trois pièces et lisez ensemble l’hexagramme.",
@@ -133,9 +133,9 @@ L["fr"] = ["Français", "Le jeu-oracle du Yi Jing pour votre agent IA.", "Posez 
 "Les menus évoluent. Les étapes Claude suivent la documentation d’Anthropic ; nous n’avons pas encore testé les autres applications.", "Puis dites",
 "Fonctionnement", "Gardez votre question à l’esprit.", "Trois pièces sont lancées six fois ; l’hexagramme se construit de bas en haut.",
 "Les traits mutants donnent un second hexagramme, et la règle de Zhu Xi désigne les textes à lire.", "Votre agent les explique au regard de votre question.",
-"Langues", "La skill demande à l’agent de répondre dans votre langue, avec les textes chinois d’origine et leur traduction. Les boutons de l’application existent en dix langues ; ses explications intégrées sont en chinois traditionnel sauf si l’agent fournit des traductions.",
+"Langues", "La skill demande à l’agent de répondre dans votre langue, avec les textes chinois d’origine et leur traduction.",
 "Développement", "Confidentialité et limites",
-"Le script et l’application n’utilisent pas le réseau. Le fournisseur de votre agent voit la conversation comme d’habitude. Les six chiffres du tirage ne sont envoyés à oracle-prediction.vercel.app que si vous ouvrez la lecture complète.",
+"Le script n’utilise pas le réseau. Le fournisseur de votre agent voit la conversation comme d’habitude. Les six chiffres du tirage ne sont envoyés à oracle-prediction.vercel.app que si vous ouvrez la lecture complète.",
 "Pour la réflexion et le divertissement ; pas un avis médical, juridique ou financier.", "Licence"]
 
 L["de"] = ["Deutsch", "Das I-Ging-Orakelspiel für deinen KI-Agenten.", "Stell eine Frage, wirf drei Münzen und lest das Hexagramm gemeinsam.",
@@ -152,9 +152,9 @@ L["de"] = ["Deutsch", "Das I-Ging-Orakelspiel für deinen KI-Agenten.", "Stell e
 "Menüs ändern sich. Die Claude-Schritte folgen der Anthropic-Dokumentation; die anderen Apps haben wir noch nicht selbst getestet.", "Dann sag",
 "So funktioniert es", "Du hältst eine Frage im Sinn.", "Drei Münzen werden sechsmal geworfen; das Hexagramm wächst von unten nach oben.",
 "Wandelnde Linien ergeben ein zweites Hexagramm, und Zhu Xis Regel bestimmt, welche Texte zu lesen sind.", "Dein Agent erklärt sie mit Blick auf deine Frage.",
-"Sprachen", "Der Skill weist den Agenten an, in deiner Sprache zu antworten, mit chinesischem Originaltext und Übersetzung. Die Schaltflächen der App gibt es in zehn Sprachen; die eingebauten Erklärungen sind in traditionellem Chinesisch, sofern der Agent keine Übersetzung liefert.",
+"Sprachen", "Der Skill weist den Agenten an, in deiner Sprache zu antworten, mit chinesischem Originaltext und Übersetzung.",
 "Entwicklung", "Datenschutz und Grenzen",
-"Skript und App nutzen kein Netzwerk. Der Anbieter deines Agenten sieht den Chat wie gewohnt. Nur wenn du die ganze Deutung öffnest, gehen die sechs Ziffern des Wurfs an oracle-prediction.vercel.app.",
+"Das Skript nutzt kein Netzwerk. Der Anbieter deines Agenten sieht den Chat wie gewohnt. Nur wenn du die ganze Deutung öffnest, gehen die sechs Ziffern des Wurfs an oracle-prediction.vercel.app.",
 "Zum Nachdenken und zur Unterhaltung, keine medizinische, rechtliche oder finanzielle Beratung.", "Lizenz"]
 
 L["pt-BR"] = ["Português (Brasil)", "O jogo do oráculo I Ching para o seu agente de IA.", "Faça uma pergunta, jogue três moedas e leiam juntos o hexagrama.",
@@ -171,9 +171,9 @@ L["pt-BR"] = ["Português (Brasil)", "O jogo do oráculo I Ching para o seu agen
 "Os menus mudam. Os passos do Claude seguem a documentação da Anthropic; os outros apps ainda não testamos.", "Depois diga",
 "Como funciona", "Mantenha sua pergunta em mente.", "Três moedas são jogadas seis vezes, formando o hexagrama de baixo para cima.",
 "Linhas mutantes geram um segundo hexagrama, e a regra de Zhu Xi define quais textos ler.", "O agente os explica de acordo com a sua pergunta.",
-"Idiomas", "A skill pede que o agente responda no seu idioma, mantendo o chinês original com tradução. Os botões do app estão em dez idiomas; as explicações incluídas são em chinês tradicional, a menos que o agente forneça traduções.",
+"Idiomas", "A skill pede que o agente responda no seu idioma, mantendo o chinês original com tradução.",
 "Desenvolvimento", "Privacidade e limites",
-"O script e o app não usam a rede. O provedor do seu agente vê o chat como de costume. Somente se você abrir a leitura completa os seis dígitos do lance são enviados a oracle-prediction.vercel.app.",
+"O script não usa a rede. O provedor do seu agente vê o chat como de costume. Somente se você abrir a leitura completa os seis dígitos do lance são enviados a oracle-prediction.vercel.app.",
 "Para reflexão e diversão; não é orientação médica, jurídica ou financeira.", "Licença"]
 
 L["vi"] = ["Tiếng Việt", "Trò chơi gieo quẻ Kinh Dịch cho trợ lý AI của bạn.", "Đặt câu hỏi, gieo ba đồng xu và cùng đọc quẻ.",
@@ -190,9 +190,9 @@ L["vi"] = ["Tiếng Việt", "Trò chơi gieo quẻ Kinh Dịch cho trợ lý AI
 "Menu của ứng dụng có thể thay đổi. Các bước cho Claude theo tài liệu của Anthropic; chúng tôi chưa tự thử các ứng dụng khác.", "Sau đó nói",
 "Cách hoạt động", "Bạn nghĩ về câu hỏi của mình.", "Ba đồng xu được gieo sáu lần, dựng quẻ từ hào dưới lên.",
 "Hào động tạo ra quẻ biến, và quy tắc của Chu Hy chọn lời cần đọc.", "Trợ lý giải thích theo câu hỏi của bạn.",
-"Ngôn ngữ", "Skill yêu cầu trợ lý trả lời bằng ngôn ngữ của bạn, giữ nguyên văn chữ Hán kèm bản dịch. Nút trong ứng dụng có mười ngôn ngữ; phần giải nghĩa sẵn có là tiếng Trung phồn thể trừ khi trợ lý cung cấp bản dịch.",
+"Ngôn ngữ", "Skill yêu cầu trợ lý trả lời bằng ngôn ngữ của bạn, giữ nguyên văn chữ Hán kèm bản dịch.",
 "Phát triển", "Quyền riêng tư và giới hạn",
-"Script và ứng dụng không dùng mạng. Nhà cung cấp trợ lý vẫn thấy cuộc trò chuyện như thường lệ. Chỉ khi bạn mở luận giải đầy đủ, sáu chữ số của quẻ mới được gửi tới oracle-prediction.vercel.app.",
+"Script không dùng mạng. Nhà cung cấp trợ lý vẫn thấy cuộc trò chuyện như thường lệ. Chỉ khi bạn mở luận giải đầy đủ, sáu chữ số của quẻ mới được gửi tới oracle-prediction.vercel.app.",
 "Để suy ngẫm và giải trí, không phải tư vấn y tế, pháp lý hay tài chính.", "Giấy phép"]
 
 # Appended to the "privacy" and "send_link" strings above.
@@ -209,33 +209,33 @@ LOGGED = {
     "vi": "Trang đó hiển thị lời giải và ghi lại lượt truy cập kèm mã quẻ.",
 }
 SPACE = {
-    "en": "To keep the game as an app too, add: and create a space from `assets/oracle-app.html`. Tested in Muse on 2026-12-16 (image download not yet checked).",
-    "zh-TW": "若也想保留成應用，加上一句：並用 `assets/oracle-app.html` 建立一個空間。已於 2026-12-16 在 Muse 測試（圖片下載尚未驗證）。",
-    "zh-CN": "若也想保留为应用，加一句：并用 `assets/oracle-app.html` 创建一个空间。已于 2026-12-16 在 Muse 测试（图片下载尚未验证）。",
-    "ja": "アプリとしても残すには「`assets/oracle-app.html` からスペースも作って」と添えます。2026-12-16 に Muse で確認済み（画像ダウンロードは未確認）。",
-    "ko": "앱으로도 남기려면 \"`assets/oracle-app.html`로 스페이스도 만들어 줘\"를 덧붙이세요. 2026-12-16 Muse에서 확인(이미지 다운로드는 미확인).",
-    "es": "Para conservarlo como app, añade: y crea un espacio con `assets/oracle-app.html`. Probado en Muse el 16-12-2026 (descarga de imagen sin verificar).",
-    "fr": "Pour le garder aussi comme appli, ajoutez : et crée un espace à partir de `assets/oracle-app.html`. Testé dans Muse le 16/12/2026 (téléchargement d'image non vérifié).",
-    "de": "Soll es auch als App bleiben, ergänze: und erstelle einen Space aus `assets/oracle-app.html`. Am 16.12.2026 in Muse getestet (Bild-Download noch ungeprüft).",
-    "pt-BR": "Para manter também como app, acrescente: e crie um espaço com `assets/oracle-app.html`. Testado no Muse em 16/12/2026 (download da imagem não verificado).",
-    "vi": "Muốn giữ thành ứng dụng, hãy thêm: và tạo một không gian từ `assets/oracle-app.html`. Đã thử trên Muse ngày 16/12/2026 (chưa kiểm tra tải ảnh).",
+    "en": "To keep the game as an app too, add: and create a space for it.",
+    "zh-TW": "若也想保留成應用，加上一句：並為它建立一個空間。",
+    "zh-CN": "若也想保留为应用，加一句：并为它创建一个空间。",
+    "ja": "アプリとしても残すには「そのスペースも作って」と添えます。",
+    "ko": "앱으로도 남기려면 \"스페이스도 만들어 줘\"를 덧붙이세요.",
+    "es": "Para conservarlo como app, añade: y crea un espacio para ella.",
+    "fr": "Pour le garder aussi comme appli, ajoutez : et crée un espace pour ce jeu.",
+    "de": "Soll es auch als App bleiben, ergänze: und erstelle einen Space dafür.",
+    "pt-BR": "Para manter também como app, acrescente: e crie um espaço para ele.",
+    "vi": "Muốn giữ thành ứng dụng, hãy thêm: và tạo một không gian cho nó.",
 }
-BUILTIN = {
-    "en": "The app's built-in explanations are in Traditional Chinese and English; your agent translates for other languages.",
-    "zh-TW": "應用內建的解說為繁體中文與英文；其他語言由你的助理翻譯。",
-    "zh-CN": "应用内置的解说为繁体中文与英文；其他语言由你的助手翻译。",
-    "ja": "アプリ内蔵の解説は繁体字中国語と英語です。ほかの言語はエージェントが翻訳します。",
-    "ko": "앱에 내장된 해설은 번체 중국어와 영어이며, 다른 언어는 에이전트가 번역합니다.",
-    "es": "Las explicaciones integradas en la app están en chino tradicional e inglés; tu agente traduce a otros idiomas.",
-    "fr": "Les explications intégrées à l'appli sont en chinois traditionnel et en anglais ; votre agent traduit les autres langues.",
-    "de": "Die eingebauten Erklärungen der App sind auf traditionellem Chinesisch und Englisch; andere Sprachen übersetzt dein Agent.",
-    "pt-BR": "As explicações embutidas no app estão em chinês tradicional e inglês; seu agente traduz para outros idiomas.",
-    "vi": "Phần giải thích có sẵn trong ứng dụng là tiếng Trung phồn thể và tiếng Anh; trợ lý sẽ dịch sang ngôn ngữ khác.",
+NOTE = {
+    "en": "An example interface. Your agent designs its own from SKILL.md.",
+    "zh-TW": "示範介面。你的助理會依 SKILL.md 自行設計。",
+    "zh-CN": "示例界面。你的助手会按 SKILL.md 自行设计。",
+    "ja": "画面は一例です。エージェントが SKILL.md に沿って独自に作ります。",
+    "ko": "예시 화면입니다. 에이전트가 SKILL.md에 따라 직접 디자인합니다.",
+    "es": "Una interfaz de ejemplo. Tu agente diseña la suya a partir de SKILL.md.",
+    "fr": "Une interface d’exemple. Votre agent conçoit la sienne à partir de SKILL.md.",
+    "de": "Eine Beispieloberfläche. Dein Agent gestaltet seine eigene nach SKILL.md.",
+    "pt-BR": "Uma interface de exemplo. Seu agente cria a própria a partir do SKILL.md.",
+    "vi": "Giao diện minh họa. Trợ lý sẽ tự thiết kế dựa trên SKILL.md.",
 }
 for code, strings in L.items():
-    strings[KEYS.index("lang_body")] += " " + BUILTIN[code]
     strings[KEYS.index("privacy")] += " " + LOGGED[code]
     strings[KEYS.index("send_link")] += ". " + SPACE[code]
+    strings[KEYS.index("watch_note")] = NOTE[code]
 
 PAGE = """<h1 align="center">六爻 Oracle</h1>
 
@@ -246,7 +246,6 @@ PAGE = """<h1 align="center">六爻 Oracle</h1>
 <p align="center">
   <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-d9a441" alt="Agent Skill">
   <img src="https://img.shields.io/badge/hexagrams-64-c8442f" alt="64 hexagrams">
-  <img src="https://img.shields.io/badge/app%20buttons-10%20languages-blue" alt="app buttons in 10 languages">
   <img src="https://img.shields.io/badge/python-standard%20library-brightgreen" alt="Python standard library only">
   <a href="{up}LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-lightgrey" alt="MIT-0 license"></a>
 </p>
@@ -263,9 +262,9 @@ PAGE = """<h1 align="center">六爻 Oracle</h1>
 
 | {way} | {best} | {start} |
 |---|---|---|
-| **{app_way}** | {app_best} | `assets/oracle-app.html` |
+| **{app_way}** | {app_best} | `SKILL.md` |
 | **{chat_way}** | {chat_best} | `SKILL.md` |
-| **{card_way}** | {card_best} | `cast.py --html` / `--svg` |
+| **{card_way}** | {card_best} | `cast.py --svg` |
 | **{code_way}** | {code_best} | `python3 scripts/cast.py` |
 
 ## {watch}
@@ -312,7 +311,6 @@ PAGE = """<h1 align="center">六爻 Oracle</h1>
 
 ```bash
 python3 scripts/cast.py --test
-python3 scripts/test_app.py   # needs Node.js
 ```
 
 ## {privacy_title}

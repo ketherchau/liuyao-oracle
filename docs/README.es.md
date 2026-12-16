@@ -16,7 +16,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-d9a441" alt="Agent Skill">
   <img src="https://img.shields.io/badge/hexagrams-64-c8442f" alt="64 hexagrams">
-  <img src="https://img.shields.io/badge/app%20buttons-10%20languages-blue" alt="app buttons in 10 languages">
   <img src="https://img.shields.io/badge/python-standard%20library-brightgreen" alt="Python standard library only">
   <a href="../LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-lightgrey" alt="MIT-0 license"></a>
 </p>
@@ -33,16 +32,16 @@
 
 | Forma | Ideal para | Qué se usa |
 |---|---|---|
-| **App o espacio** | Agentes con artifacts, canvas o apps integradas | `assets/oracle-app.html` |
+| **App o espacio** | Agentes con artifacts, canvas o apps integradas | `SKILL.md` |
 | **Tarjetas en el chat** | Cualquier chat | `SKILL.md` |
-| **Imagen o página** | Agentes que ejecutan código y comparten archivos | `cast.py --html` / `--svg` |
+| **Imagen o página** | Agentes que ejecutan código y comparten archivos | `cast.py --svg` |
 | **Terminal** | Agentes de programación y scripts | `python3 scripts/cast.py` |
 
 ## Míralo
 
 <p align="center"><a href="media/demo.mp4"><img src="media/demo.gif" width="800" alt="Míralo"></a></p>
 
-Haz clic en la animación para ver el vídeo.
+Una interfaz de ejemplo. Tu agente diseña la suya a partir de SKILL.md.
 
 ## Qué puedes pedir
 
@@ -60,7 +59,7 @@ Haz clic en la animación para ver el vídeo.
 | Claude | Descarga el zip de Releases y ve a Customize > Skills > + > Upload a skill (con ejecución de código) |
 | ChatGPT | Skills > Create > Upload from your computer (planes Business, Enterprise, Edu y similares) |
 | Grok | Skills > importar el zip |
-| Muse | Envíale el enlace del repositorio y pídele que instale la skill. Para conservarlo como app, añade: y crea un espacio con `assets/oracle-app.html`. Probado en Muse el 16-12-2026 (descarga de imagen sin verificar). |
+| Muse | Envíale el enlace del repositorio y pídele que instale la skill. Para conservarlo como app, añade: y crea un espacio para ella. |
 | Claude Code, Codex, Cursor y otros | `npx skills add ketherchau/liuyao-oracle` |
 
 Los menús cambian. Los pasos de Claude siguen la documentación de Anthropic; las otras apps aún no las hemos probado.
@@ -76,18 +75,17 @@ Luego di: **“Juguemos al oráculo 六爻”**
 
 ## Idiomas
 
-La skill pide al agente responder en tu idioma, con los textos originales en chino y su traducción. Los botones de la app están en diez idiomas; sus explicaciones incluidas están en chino tradicional salvo que el agente aporte traducciones. Las explicaciones integradas en la app están en chino tradicional e inglés; tu agente traduce a otros idiomas.
+La skill pide al agente responder en tu idioma, con los textos originales en chino y su traducción.
 
 ## Desarrollo
 
 ```bash
 python3 scripts/cast.py --test
-python3 scripts/test_app.py   # needs Node.js
 ```
 
 ## Privacidad y límites
 
-El script y la app no usan la red. El proveedor de tu agente ve el chat como siempre. Solo si abres la lectura completa se envían los seis dígitos de la tirada a oracle-prediction.vercel.app. Ese sitio muestra la lectura y registra la visita junto con el hexagrama.
+El script no usa la red. El proveedor de tu agente ve el chat como siempre. Solo si abres la lectura completa se envían los seis dígitos de la tirada a oracle-prediction.vercel.app. Ese sitio muestra la lectura y registra la visita junto con el hexagrama.
 
 **Para reflexionar y entretenerse; no es consejo médico, legal ni financiero.**
 

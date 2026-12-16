@@ -40,5 +40,3 @@ for (const h of Object.values(out)) {
 if (Object.keys(out).length !== 64 || Object.values(out).some((h) => h.lines?.length !== 6)) throw new Error("bad data");
 const body = Object.entries(out).map(([k, v]) => `"${k}": ${JSON.stringify(v)}`).join(",\n");
 writeFileSync(dataFile, `{\n${body}\n}\n`);
-const template = readFileSync(`${here}app.template.html`, "utf8");
-writeFileSync(`${here}../assets/oracle-app.html`, template.replace("/*DATA*/null", () => JSON.stringify(out)));

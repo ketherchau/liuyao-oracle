@@ -16,7 +16,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-d9a441" alt="Agent Skill">
   <img src="https://img.shields.io/badge/hexagrams-64-c8442f" alt="64 hexagrams">
-  <img src="https://img.shields.io/badge/app%20buttons-10%20languages-blue" alt="app buttons in 10 languages">
   <img src="https://img.shields.io/badge/python-standard%20library-brightgreen" alt="Python standard library only">
   <a href="../LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-lightgrey" alt="MIT-0 license"></a>
 </p>
@@ -33,16 +32,16 @@
 
 | Cách | Phù hợp với | Dùng gì |
 |---|---|---|
-| **Ứng dụng hoặc không gian** | Trợ lý có artifact, canvas hoặc ứng dụng tích hợp | `assets/oracle-app.html` |
+| **Ứng dụng hoặc không gian** | Trợ lý có artifact, canvas hoặc ứng dụng tích hợp | `SKILL.md` |
 | **Thẻ trong khung chat** | Mọi khung chat | `SKILL.md` |
-| **Ảnh hoặc trang** | Trợ lý chạy được mã và chia sẻ tệp | `cast.py --html` / `--svg` |
+| **Ảnh hoặc trang** | Trợ lý chạy được mã và chia sẻ tệp | `cast.py --svg` |
 | **Terminal** | Trợ lý lập trình và script | `python3 scripts/cast.py` |
 
 ## Xem thử
 
 <p align="center"><a href="media/demo.mp4"><img src="media/demo.gif" width="800" alt="Xem thử"></a></p>
 
-Bấm vào ảnh động để xem video.
+Giao diện minh họa. Trợ lý sẽ tự thiết kế dựa trên SKILL.md.
 
 ## Bạn có thể hỏi gì
 
@@ -60,7 +59,7 @@ Bấm vào ảnh động để xem video.
 | Claude | Tải zip từ Releases rồi vào Customize > Skills > + > Upload a skill (bật chạy mã) |
 | ChatGPT | Skills > Create > Upload from your computer (gói Business, Enterprise, Edu và tương tự) |
 | Grok | Skills > nhập tệp zip |
-| Muse | Gửi liên kết kho mã và yêu cầu cài skill. Muốn giữ thành ứng dụng, hãy thêm: và tạo một không gian từ `assets/oracle-app.html`. Đã thử trên Muse ngày 16/12/2026 (chưa kiểm tra tải ảnh). |
+| Muse | Gửi liên kết kho mã và yêu cầu cài skill. Muốn giữ thành ứng dụng, hãy thêm: và tạo một không gian cho nó. |
 | Claude Code, Codex, Cursor và các công cụ khác | `npx skills add ketherchau/liuyao-oracle` |
 
 Menu của ứng dụng có thể thay đổi. Các bước cho Claude theo tài liệu của Anthropic; chúng tôi chưa tự thử các ứng dụng khác.
@@ -76,18 +75,17 @@ Sau đó nói: **“Chơi gieo quẻ 六爻”**
 
 ## Ngôn ngữ
 
-Skill yêu cầu trợ lý trả lời bằng ngôn ngữ của bạn, giữ nguyên văn chữ Hán kèm bản dịch. Nút trong ứng dụng có mười ngôn ngữ; phần giải nghĩa sẵn có là tiếng Trung phồn thể trừ khi trợ lý cung cấp bản dịch. Phần giải thích có sẵn trong ứng dụng là tiếng Trung phồn thể và tiếng Anh; trợ lý sẽ dịch sang ngôn ngữ khác.
+Skill yêu cầu trợ lý trả lời bằng ngôn ngữ của bạn, giữ nguyên văn chữ Hán kèm bản dịch.
 
 ## Phát triển
 
 ```bash
 python3 scripts/cast.py --test
-python3 scripts/test_app.py   # needs Node.js
 ```
 
 ## Quyền riêng tư và giới hạn
 
-Script và ứng dụng không dùng mạng. Nhà cung cấp trợ lý vẫn thấy cuộc trò chuyện như thường lệ. Chỉ khi bạn mở luận giải đầy đủ, sáu chữ số của quẻ mới được gửi tới oracle-prediction.vercel.app. Trang đó hiển thị lời giải và ghi lại lượt truy cập kèm mã quẻ.
+Script không dùng mạng. Nhà cung cấp trợ lý vẫn thấy cuộc trò chuyện như thường lệ. Chỉ khi bạn mở luận giải đầy đủ, sáu chữ số của quẻ mới được gửi tới oracle-prediction.vercel.app. Trang đó hiển thị lời giải và ghi lại lượt truy cập kèm mã quẻ.
 
 **Để suy ngẫm và giải trí, không phải tư vấn y tế, pháp lý hay tài chính.**
 

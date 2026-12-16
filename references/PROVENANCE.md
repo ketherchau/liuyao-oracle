@@ -13,6 +13,6 @@ The author publishes the modern layers, with the rest of this repository, under 
 
 ## Regenerating
 
-`node scripts/gen.mjs` rebuilds `hexagrams.json` and `assets/oracle-app.html`. English texts live in `en.json`. The Chinese layer comes from the private LiuYao source tree (`server/src/lib/yijing`); without it the script keeps the Chinese text already in `hexagrams.json`, so edit it there.
+`node scripts/gen.mjs` rebuilds `hexagrams.json`. English texts live in `en.json`. The Chinese layer comes from the private LiuYao source tree (`server/src/lib/yijing`); without it the script keeps the Chinese text already in `hexagrams.json`, so edit it there.
 
 The classical text has been checked for completeness and spot-checked, not collated against a reference edition of the 周易.
