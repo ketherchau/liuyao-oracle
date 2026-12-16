@@ -16,7 +16,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-d9a441" alt="Agent Skill">
   <img src="https://img.shields.io/badge/hexagrams-64-c8442f" alt="64 hexagrams">
-  <img src="https://img.shields.io/badge/languages-10-blue" alt="10 languages">
+  <img src="https://img.shields.io/badge/app%20buttons-10%20languages-blue" alt="app buttons in 10 languages">
   <img src="https://img.shields.io/badge/python-standard%20library-brightgreen" alt="Python standard library only">
   <a href="../LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-lightgrey" alt="MIT-0 license"></a>
 </p>
@@ -60,7 +60,7 @@ Cliquez sur l’animation pour voir la vidéo.
 | Claude | Téléchargez le zip dans Releases puis Customize > Skills > + > Upload a skill (exécution de code activée) |
 | ChatGPT | Skills > Create > Upload from your computer (offres Business, Enterprise, Edu et similaires) |
 | Grok | Skills > importer le zip |
-| Muse | Envoyez-lui le lien du dépôt et demandez d’installer la skill |
+| Muse | Envoyez-lui le lien du dépôt et demandez d’installer la skill. Pour le garder aussi comme appli, ajoutez : et crée un espace à partir de `assets/oracle-app.html`. Testé dans Muse le 16/12/2026 (téléchargement d'image non vérifié). |
 | Claude Code, Codex, Cursor et autres | `npx skills add ketherchau/liuyao-oracle` |
 
 Les menus évoluent. Les étapes Claude suivent la documentation d’Anthropic ; nous n’avons pas encore testé les autres applications.
@@ -76,18 +76,18 @@ Puis dites: **“Jouons à l’oracle 六爻”**
 
 ## Langues
 
-La skill demande à l’agent de répondre dans votre langue, avec les textes chinois d’origine et leur traduction. Les boutons de l’application existent en dix langues ; ses explications intégrées sont en chinois traditionnel sauf si l’agent fournit des traductions.
+La skill demande à l’agent de répondre dans votre langue, avec les textes chinois d’origine et leur traduction. Les boutons de l’application existent en dix langues ; ses explications intégrées sont en chinois traditionnel sauf si l’agent fournit des traductions. Les explications intégrées à l'appli sont en chinois traditionnel et en anglais ; votre agent traduit les autres langues.
 
 ## Développement
 
 ```bash
 python3 scripts/cast.py --test
-python3 scripts/test_app.py
+python3 scripts/test_app.py   # needs Node.js
 ```
 
 ## Confidentialité et limites
 
-Le script et l’application n’utilisent pas le réseau. Le fournisseur de votre agent voit la conversation comme d’habitude. Les six chiffres du tirage ne sont envoyés à oracle-prediction.vercel.app que si vous ouvrez la lecture complète.
+Le script et l’application n’utilisent pas le réseau. Le fournisseur de votre agent voit la conversation comme d’habitude. Les six chiffres du tirage ne sont envoyés à oracle-prediction.vercel.app que si vous ouvrez la lecture complète. Ce site affiche la lecture et enregistre la visite avec le tirage.
 
 **Pour la réflexion et le divertissement ; pas un avis médical, juridique ou financier.**
 

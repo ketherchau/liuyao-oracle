@@ -1,6 +1,9 @@
 """The app (JavaScript) must pick the same texts as cast.py for every possible cast."""
-import json, pathlib, subprocess
+import json, pathlib, shutil, subprocess, sys
 from cast import read
+
+if not shutil.which("node"):
+    sys.exit("test_app.py needs Node.js (the `node` command) to run the app's JavaScript; nothing was tested.")
 
 app = str(pathlib.Path(__file__).resolve().parent.parent / "assets" / "oracle-app.html")
 codes = ["".join(str(6 + (c >> 2 * i & 3)) for i in range(6)) for c in range(4 ** 6)]

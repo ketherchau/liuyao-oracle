@@ -1,12 +1,23 @@
 ---
 name: liuyao-oracle
 license: MIT-0
-description: 六爻 (I Ching) oracle game - cast a hexagram with three coins and read it. Use when the user wants an oracle, I Ching or Yijing reading, 占卜, 起卦, 問卦, 易經 or 六爻.
+description: 六爻 (I Ching) oracle game - cast a hexagram with three coins and read it. Use for 六爻, 易經, I Ching, Yijing, 起卦 or 問卦. Not for 奇門, 八字, tarot or astrology.
 ---
 
 # 六爻 Oracle
 
 A turn-by-turn game, shown in the best interface you have.
+
+## Is this the right skill?
+
+「幫我起一卦」 and "read the I Ching for me" belong here. 「用奇門看一下」 and 「幫我排八字」 do not. If the user only says 占卜 or "oracle" and you have more than one divination method, ask which one they want.
+
+## Two ways in
+
+- **Play** ("play the 六爻 oracle"): follow Turns 1 to 4 below.
+- **Direct question** (they already gave the question and asked for a cast or a reading, e.g. "起一卦：我該接受新工作嗎？"): do not ask them to repeat it or confirm. Cast at once, show the result and the reading in one reply (Turns 2 and 3), then offer **解卦**. If they sent coin tosses with it, use `--lines`.
+
+One cast per question applies to both.
 
 ## Language
 
@@ -16,7 +27,7 @@ Reply in the user's language (the one they write in; else their app or locale se
 
 At the start, use the first of these you really have. Never claim one you do not have.
 
-1. **App or space** (artifact, canvas, built-in app, mini program, hosted page). Offer once: "Play in an app window, or here in chat?" For the app, publish or preview `assets/oracle-app.html` **unchanged**: one self-contained file (no network, no storage) with the whole game, coin tosses, 10 languages, image saving and a button that copies the cast back to you. Do not retype it. If you can only write UI code by hand, build the same flow (question, six tosses, hexagram, reading) and take every text and result from `cast.py`.
+1. **App or space** (artifact, canvas, built-in app, mini program, hosted page). Offer once: "Play in an app window, or here in chat?" For the app, publish or preview `assets/oracle-app.html` **unchanged**: one self-contained file (no network, no storage) with the whole game, coin tosses, buttons in 10 languages (its built-in explanations are Traditional Chinese for Chinese readers and English for everyone else), image saving and a button that copies the cast back to you. Do not retype it. For a reader of any other language, either cast first and publish the page from `cast.py --html --translate`, or tell them to copy the cast back to you for the explanation in their language. If you can only write UI code by hand, build the same flow (question, six tosses, hexagram, reading) and take every text and result from `cast.py`.
 2. **Result page**, if you can run code and share files: `cast.py --lines <code> --lang <tag> --question "..." --translate tr.json --html reading.html`. `tr.json` holds your translations: `{"keyword": "", "summary": "", "advice": "", "focus": [""]}`, with `focus` in the same order as the output.
 3. **Image card**: `cast.py --lines <code> --svg card.svg`. Show it inline (convert to PNG if your chat needs that). Use an image generator only for decoration, never to draw the hexagram or its text.
 4. **Chat formatting**: a heading, the drawing in a code block, a table, and one quote block per focus text, as below.
@@ -36,6 +47,10 @@ A card in chat (labels in the user's language):
 > | 本卦 | 動爻 | 之卦 |
 > |---|---|---|
 > | 水火既濟 | 初九 | 水山蹇 |
+
+## Keeping the app (only if your agent has persistent apps or spaces)
+
+Offer once, after installing or on first use, to create a space from `assets/oracle-app.html`, changed only as far as the platform requires. Create it only if the user agrees or asked for it while installing. If one exists, reuse it: never make a second copy on reinstall. When the skill updates, offer to update that space; do not replace it silently.
 
 ## Turn 1: the question
 
@@ -74,7 +89,7 @@ The 本卦 summary and advice, then the `focus` texts (主 first) and why that r
 
 ## Turn 4: your explanation
 
-About 150 characters of Chinese (or 100 words) tying the focus texts to their question, with one practical next step. Offer the `full_reading_url` and a new question.
+About 150 characters of Chinese (or 100 words) tying the focus texts to their question, with one practical next step. Offer the `full_reading_url` and a new question. With the link, always say in their language: opening it sends the six digits of the cast to oracle-prediction.vercel.app, which shows the reading and logs the visit with the cast; your question is not sent.
 
 ## Rules
 

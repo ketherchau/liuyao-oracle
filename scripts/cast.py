@@ -63,7 +63,7 @@ def read(lines: list[int]) -> dict:
         focus = [whole(changed, "之卦", "主")]
 
     def brief(h: dict) -> dict:
-        return {k: v for k, v in h.items() if k not in ("lines", "yong")}
+        return {k: v for k, v in h.items() if k not in ("lines", "yong", "en_text")}
 
     drawing = [("▅▅▅▅▅▅▅" if v % 2 else "▅▅▅　▅▅▅") + ("  ○" if v == 9 else "  ×" if v == 6 else "") for v in lines]
     code = "".join(map(str, lines))
@@ -75,7 +75,7 @@ def read(lines: list[int]) -> dict:
         "changed": brief(changed) if changed else None,
         "rule": RULES[n],
         "focus": focus,
-        "full_reading_url": "https://oracle-prediction.vercel.app/?l=" + code,
+        "full_reading_url": f"https://oracle-prediction.vercel.app/reading/{code}?src=skill",
     }
 
 
@@ -99,9 +99,10 @@ def svg_card(r: dict) -> str:
         color = "#d9a441" if v in (6, 9) else "#f3ead8"
         for x, w in [(200, 320)] if v % 2 else [(200, 135), (385, 135)]:
             out.append(f'<rect x="{x}" y="{y}" width="{w}" height="30" rx="4" fill="{color}"/>')
-    out.append(text(690, 26, "#f3ead8", r["primary"]["guaci"][:26]))
+    guaci = r["primary"]["guaci"]  # two lines of 26 hold the longest 卦辭 (38 characters)
+    out += [text(690 + 34 * i, 26, "#f3ead8", guaci[i * 26:(i + 1) * 26]) for i in range(-(-len(guaci) // 26))]
     if r["changed"]:
-        out.append(text(760, 36, "#c8442f", "→ " + r["changed"]["name"]))
+        out.append(text(770, 36, "#c8442f", "→ " + r["changed"]["name"]))
     out.append(text(830, 28, "#a2968a", r["primary"]["keyword"]))
     return "".join(out) + "</svg>"
 
@@ -115,6 +116,7 @@ def test() -> None:
     assert read([9] * 6)["focus"][0]["line"] == "用九" and read([6] * 6)["focus"][0]["line"] == "用六"
     assert read([9, 7, 7, 7, 7, 7])["focus"][0]["line"] == "初九"
     assert [f["line"] for f in read([9, 9, 9, 9, 7, 7])["focus"]] == ["九五", "上九"]
+    assert max(len(h["guaci"]) for h in DATA.values()) <= 52  # the card has room for two lines
     assert svg_card(read([9] * 6)).endswith("</svg>")
     print("ok: all 4096 casts")
 

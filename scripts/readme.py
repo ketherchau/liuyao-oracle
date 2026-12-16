@@ -195,6 +195,48 @@ L["vi"] = ["Tiếng Việt", "Trò chơi gieo quẻ Kinh Dịch cho trợ lý AI
 "Script và ứng dụng không dùng mạng. Nhà cung cấp trợ lý vẫn thấy cuộc trò chuyện như thường lệ. Chỉ khi bạn mở luận giải đầy đủ, sáu chữ số của quẻ mới được gửi tới oracle-prediction.vercel.app.",
 "Để suy ngẫm và giải trí, không phải tư vấn y tế, pháp lý hay tài chính.", "Giấy phép"]
 
+# Appended to the "privacy" and "send_link" strings above.
+LOGGED = {
+    "en": "That site shows the reading and logs the visit with the cast.",
+    "zh-TW": "該網站會顯示解讀，並連同卦碼記錄這次造訪。",
+    "zh-CN": "该网站会显示解读，并连同卦码记录这次访问。",
+    "ja": "そのサイトは解釈を表示し、卦コードとともにアクセスを記録します。",
+    "ko": "해당 사이트는 풀이를 보여 주고 괘 코드와 함께 방문을 기록합니다.",
+    "es": "Ese sitio muestra la lectura y registra la visita junto con el hexagrama.",
+    "fr": "Ce site affiche la lecture et enregistre la visite avec le tirage.",
+    "de": "Die Seite zeigt die Deutung und protokolliert den Aufruf samt Wurf.",
+    "pt-BR": "O site mostra a leitura e registra a visita com o hexagrama.",
+    "vi": "Trang đó hiển thị lời giải và ghi lại lượt truy cập kèm mã quẻ.",
+}
+SPACE = {
+    "en": "To keep the game as an app too, add: and create a space from `assets/oracle-app.html`. Tested in Muse on 2026-12-16 (image download not yet checked).",
+    "zh-TW": "若也想保留成應用，加上一句：並用 `assets/oracle-app.html` 建立一個空間。已於 2026-12-16 在 Muse 測試（圖片下載尚未驗證）。",
+    "zh-CN": "若也想保留为应用，加一句：并用 `assets/oracle-app.html` 创建一个空间。已于 2026-12-16 在 Muse 测试（图片下载尚未验证）。",
+    "ja": "アプリとしても残すには「`assets/oracle-app.html` からスペースも作って」と添えます。2026-12-16 に Muse で確認済み（画像ダウンロードは未確認）。",
+    "ko": "앱으로도 남기려면 \"`assets/oracle-app.html`로 스페이스도 만들어 줘\"를 덧붙이세요. 2026-12-16 Muse에서 확인(이미지 다운로드는 미확인).",
+    "es": "Para conservarlo como app, añade: y crea un espacio con `assets/oracle-app.html`. Probado en Muse el 16-12-2026 (descarga de imagen sin verificar).",
+    "fr": "Pour le garder aussi comme appli, ajoutez : et crée un espace à partir de `assets/oracle-app.html`. Testé dans Muse le 16/12/2026 (téléchargement d'image non vérifié).",
+    "de": "Soll es auch als App bleiben, ergänze: und erstelle einen Space aus `assets/oracle-app.html`. Am 16.12.2026 in Muse getestet (Bild-Download noch ungeprüft).",
+    "pt-BR": "Para manter também como app, acrescente: e crie um espaço com `assets/oracle-app.html`. Testado no Muse em 16/12/2026 (download da imagem não verificado).",
+    "vi": "Muốn giữ thành ứng dụng, hãy thêm: và tạo một không gian từ `assets/oracle-app.html`. Đã thử trên Muse ngày 16/12/2026 (chưa kiểm tra tải ảnh).",
+}
+BUILTIN = {
+    "en": "The app's built-in explanations are in Traditional Chinese and English; your agent translates for other languages.",
+    "zh-TW": "應用內建的解說為繁體中文與英文；其他語言由你的助理翻譯。",
+    "zh-CN": "应用内置的解说为繁体中文与英文；其他语言由你的助手翻译。",
+    "ja": "アプリ内蔵の解説は繁体字中国語と英語です。ほかの言語はエージェントが翻訳します。",
+    "ko": "앱에 내장된 해설은 번체 중국어와 영어이며, 다른 언어는 에이전트가 번역합니다.",
+    "es": "Las explicaciones integradas en la app están en chino tradicional e inglés; tu agente traduce a otros idiomas.",
+    "fr": "Les explications intégrées à l'appli sont en chinois traditionnel et en anglais ; votre agent traduit les autres langues.",
+    "de": "Die eingebauten Erklärungen der App sind auf traditionellem Chinesisch und Englisch; andere Sprachen übersetzt dein Agent.",
+    "pt-BR": "As explicações embutidas no app estão em chinês tradicional e inglês; seu agente traduz para outros idiomas.",
+    "vi": "Phần giải thích có sẵn trong ứng dụng là tiếng Trung phồn thể và tiếng Anh; trợ lý sẽ dịch sang ngôn ngữ khác.",
+}
+for code, strings in L.items():
+    strings[KEYS.index("lang_body")] += " " + BUILTIN[code]
+    strings[KEYS.index("privacy")] += " " + LOGGED[code]
+    strings[KEYS.index("send_link")] += ". " + SPACE[code]
+
 PAGE = """<h1 align="center">六爻 Oracle</h1>
 
 <p align="center">
@@ -204,7 +246,7 @@ PAGE = """<h1 align="center">六爻 Oracle</h1>
 <p align="center">
   <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-d9a441" alt="Agent Skill">
   <img src="https://img.shields.io/badge/hexagrams-64-c8442f" alt="64 hexagrams">
-  <img src="https://img.shields.io/badge/languages-10-blue" alt="10 languages">
+  <img src="https://img.shields.io/badge/app%20buttons-10%20languages-blue" alt="app buttons in 10 languages">
   <img src="https://img.shields.io/badge/python-standard%20library-brightgreen" alt="Python standard library only">
   <a href="{up}LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-lightgrey" alt="MIT-0 license"></a>
 </p>
@@ -270,7 +312,7 @@ PAGE = """<h1 align="center">六爻 Oracle</h1>
 
 ```bash
 python3 scripts/cast.py --test
-python3 scripts/test_app.py
+python3 scripts/test_app.py   # needs Node.js
 ```
 
 ## {privacy_title}

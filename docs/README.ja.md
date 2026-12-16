@@ -16,7 +16,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-d9a441" alt="Agent Skill">
   <img src="https://img.shields.io/badge/hexagrams-64-c8442f" alt="64 hexagrams">
-  <img src="https://img.shields.io/badge/languages-10-blue" alt="10 languages">
+  <img src="https://img.shields.io/badge/app%20buttons-10%20languages-blue" alt="app buttons in 10 languages">
   <img src="https://img.shields.io/badge/python-standard%20library-brightgreen" alt="Python standard library only">
   <a href="../LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-lightgrey" alt="MIT-0 license"></a>
 </p>
@@ -60,7 +60,7 @@
 | Claude | Releases から zip を入手し、Customize > Skills > + > Upload a skill（コード実行を有効に） |
 | ChatGPT | Skills > Create > Upload from your computer（Business、Enterprise、Edu などのプラン） |
 | Grok | Skills > zip を取り込む |
-| Muse | リポジトリの URL を送り、このスキルを入れてと頼む |
+| Muse | リポジトリの URL を送り、このスキルを入れてと頼む. アプリとしても残すには「`assets/oracle-app.html` からスペースも作って」と添えます。2026-12-16 に Muse で確認済み（画像ダウンロードは未確認）。 |
 | Claude Code、Codex、Cursor など | `npx skills add ketherchau/liuyao-oracle` |
 
 各アプリのメニューは変わることがあります。Claude の手順は Anthropic の公式文書に基づきます。他のアプリは未検証です。
@@ -76,18 +76,18 @@
 
 ## 言語
 
-スキルはエージェントにあなたの言語で答えるよう指示し、卦辞と爻辞は漢文の原文と訳で示します。アプリの操作表示は10言語対応、内蔵の解説は繁体字中国語で、他の言語はエージェントが訳を渡します。
+スキルはエージェントにあなたの言語で答えるよう指示し、卦辞と爻辞は漢文の原文と訳で示します。アプリの操作表示は10言語対応、内蔵の解説は繁体字中国語で、他の言語はエージェントが訳を渡します。 アプリ内蔵の解説は繁体字中国語と英語です。ほかの言語はエージェントが翻訳します。
 
 ## 開発
 
 ```bash
 python3 scripts/cast.py --test
-python3 scripts/test_app.py
+python3 scripts/test_app.py   # needs Node.js
 ```
 
 ## プライバシーと注意
 
-スクリプトとアプリは通信しません。会話はいつも通りエージェントの提供元に見えます。「詳しい解説」を開いた場合のみ、卦の6桁の番号が oracle-prediction.vercel.app に送られます。
+スクリプトとアプリは通信しません。会話はいつも通りエージェントの提供元に見えます。「詳しい解説」を開いた場合のみ、卦の6桁の番号が oracle-prediction.vercel.app に送られます。 そのサイトは解釈を表示し、卦コードとともにアクセスを記録します。
 
 **内省と娯楽のためのもので、医療・法律・金融の助言ではありません。**
 

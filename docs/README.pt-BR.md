@@ -16,7 +16,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-d9a441" alt="Agent Skill">
   <img src="https://img.shields.io/badge/hexagrams-64-c8442f" alt="64 hexagrams">
-  <img src="https://img.shields.io/badge/languages-10-blue" alt="10 languages">
+  <img src="https://img.shields.io/badge/app%20buttons-10%20languages-blue" alt="app buttons in 10 languages">
   <img src="https://img.shields.io/badge/python-standard%20library-brightgreen" alt="Python standard library only">
   <a href="../LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-lightgrey" alt="MIT-0 license"></a>
 </p>
@@ -60,7 +60,7 @@ Clique na animação para ver o vídeo.
 | Claude | Baixe o zip em Releases e vá em Customize > Skills > + > Upload a skill (execução de código ativada) |
 | ChatGPT | Skills > Create > Upload from your computer (planos Business, Enterprise, Edu e similares) |
 | Grok | Skills > importar o zip |
-| Muse | Envie o link do repositório e peça para instalar a skill |
+| Muse | Envie o link do repositório e peça para instalar a skill. Para manter também como app, acrescente: e crie um espaço com `assets/oracle-app.html`. Testado no Muse em 16/12/2026 (download da imagem não verificado). |
 | Claude Code, Codex, Cursor e outros | `npx skills add ketherchau/liuyao-oracle` |
 
 Os menus mudam. Os passos do Claude seguem a documentação da Anthropic; os outros apps ainda não testamos.
@@ -76,18 +76,18 @@ Depois diga: **“Vamos jogar o oráculo 六爻”**
 
 ## Idiomas
 
-A skill pede que o agente responda no seu idioma, mantendo o chinês original com tradução. Os botões do app estão em dez idiomas; as explicações incluídas são em chinês tradicional, a menos que o agente forneça traduções.
+A skill pede que o agente responda no seu idioma, mantendo o chinês original com tradução. Os botões do app estão em dez idiomas; as explicações incluídas são em chinês tradicional, a menos que o agente forneça traduções. As explicações embutidas no app estão em chinês tradicional e inglês; seu agente traduz para outros idiomas.
 
 ## Desenvolvimento
 
 ```bash
 python3 scripts/cast.py --test
-python3 scripts/test_app.py
+python3 scripts/test_app.py   # needs Node.js
 ```
 
 ## Privacidade e limites
 
-O script e o app não usam a rede. O provedor do seu agente vê o chat como de costume. Somente se você abrir a leitura completa os seis dígitos do lance são enviados a oracle-prediction.vercel.app.
+O script e o app não usam a rede. O provedor do seu agente vê o chat como de costume. Somente se você abrir a leitura completa os seis dígitos do lance são enviados a oracle-prediction.vercel.app. O site mostra a leitura e registra a visita com o hexagrama.
 
 **Para reflexão e diversão; não é orientação médica, jurídica ou financeira.**
 
