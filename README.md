@@ -20,11 +20,11 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-lightgrey" alt="MIT-0 license"></a>
 </p>
 
-<p align="center"><b>The I Ching oracle game for your AI agent.</b></p>
+<p align="center"><b>The 六爻 oracle game for your AI agent.</b></p>
 
 <p align="center">Ask a question. Toss three coins. Read the hexagram together.</p>
 
-<p align="center"><img src="docs/media/hero.jpg" width="800" alt="The I Ching oracle game for your AI agent."></p>
+<p align="center"><img src="docs/media/hero.jpg" width="800" alt="The 六爻 oracle game for your AI agent."></p>
 
 六爻 Oracle is an agent skill: install it once, then say you want a reading. Your agent runs the game in an app window, a card or plain chat, in your language. All 64 卦辭, 384 爻辭 and 用九/用六 are included. No account, server or API key.
 
