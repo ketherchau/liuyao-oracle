@@ -85,7 +85,6 @@ def read(lines: list[int], lang: str = "zh") -> dict:
         "changed": brief(changed) if changed else None,
         "rule": RULES[n],
         "focus": focus,
-        "full_reading_url": f"https://oracle-prediction.vercel.app/reading/{code}?src=skill",
     }
 
 

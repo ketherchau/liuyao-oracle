@@ -85,7 +85,7 @@ python3 scripts/cast.py --test
 
 ## Privacidad y límites
 
-El script no usa la red. El proveedor de tu agente ve el chat como siempre. Solo si abres la lectura completa se envían los seis dígitos de la tirada a oracle-prediction.vercel.app. Ese sitio muestra la lectura y registra la visita junto con el hexagrama.
+El script no usa la red. El proveedor de tu agente ve el chat como siempre.
 
 **Para reflexionar y entretenerse; no es consejo médico, legal ni financiero.**
 

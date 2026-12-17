@@ -85,7 +85,7 @@ python3 scripts/cast.py --test
 
 ## Datenschutz und Grenzen
 
-Das Skript nutzt kein Netzwerk. Der Anbieter deines Agenten sieht den Chat wie gewohnt. Nur wenn du die ganze Deutung öffnest, gehen die sechs Ziffern des Wurfs an oracle-prediction.vercel.app. Die Seite zeigt die Deutung und protokolliert den Aufruf samt Wurf.
+Das Skript nutzt kein Netzwerk. Der Anbieter deines Agenten sieht den Chat wie gewohnt.
 
 **Zum Nachdenken und zur Unterhaltung, keine medizinische, rechtliche oder finanzielle Beratung.**
 

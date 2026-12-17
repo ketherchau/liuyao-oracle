@@ -25,7 +25,7 @@ L["en"] = ["English", "The I Ching oracle game for your AI agent.", "Ask a quest
 "Moving lines turn it into a second hexagram, and 朱熹's rule picks which texts to read.", "Your agent explains them for your question.",
 "Languages", "The skill tells your agent to answer in your language, keeping 卦辭 and 爻辭 in the original Chinese with a translation.",
 "Development", "Privacy and limits",
-"The script makes no network requests. Your agent's provider sees your chat as usual. The full-reading link sends only the six digits of the cast to oracle-prediction.vercel.app, and only if you open it.",
+"The script makes no network requests. Your agent's provider sees your chat as usual.",
 "For reflection and entertainment, not medical, legal or financial advice.", "License"]
 
 L["zh-TW"] = ["繁體中文", "給你的 AI 助理的易經占卜遊戲。", "問一件事，擲三枚銅錢，一起解卦。",
@@ -43,7 +43,7 @@ L["zh-TW"] = ["繁體中文", "給你的 AI 助理的易經占卜遊戲。", "�
 "運作方式", "默念你的問題。", "三枚銅錢擲六次，由初爻向上成卦。", "動爻生出之卦，依朱熹的方法決定讀哪些卦爻辭。", "助理就你的問題加以解說。",
 "語言", "skill 要求助理用你的語言回答，卦辭與爻辭保留中文原文。",
 "開發", "隱私與限制",
-"腳本不會連網。助理的服務商照常看得到對話內容。只有當你點開「完整解讀」時，六位卦碼才會送到 oracle-prediction.vercel.app。",
+"腳本不會連網。助理的服務商照常看得到對話內容。",
 "僅供反思與娛樂，並非醫療、法律或財務意見。", "授權"]
 
 L["zh-CN"] = ["简体中文", "给你的 AI 助理的易经占卜游戏。", "问一件事，掷三枚铜钱，一起解卦。",
@@ -61,7 +61,7 @@ L["zh-CN"] = ["简体中文", "给你的 AI 助理的易经占卜游戏。", "�
 "工作原理", "默念你的问题。", "三枚铜钱掷六次，从初爻向上成卦。", "动爻生出之卦，按朱熹的方法决定读哪些卦爻辞。", "助理针对你的问题加以解说。",
 "语言", "skill 要求助理用你的语言回答，卦辞与爻辞保留中文原文。",
 "开发", "隐私与限制",
-"脚本不会联网。助理的服务商照常能看到对话内容。只有当你打开“完整解读”时，六位卦码才会发送到 oracle-prediction.vercel.app。",
+"脚本不会联网。助理的服务商照常能看到对话内容。",
 "仅供反思与娱乐，并非医疗、法律或财务意见。", "许可证"]
 
 L["ja"] = ["日本語", "AI エージェントで遊ぶ易占いゲーム。", "問いを立て、硬貨を三枚投げ、卦を一緒に読みます。",
@@ -79,7 +79,7 @@ L["ja"] = ["日本語", "AI エージェントで遊ぶ易占いゲーム。", "
 "仕組み", "問いを心に念じます。", "三枚の硬貨を六回投げ、下の爻から卦を組み立てます。", "変爻があれば之卦ができ、朱熹の方法で読む辞を決めます。", "エージェントがあなたの問いに沿って説明します。",
 "言語", "スキルはエージェントにあなたの言語で答えるよう指示し、卦辞と爻辞は漢文の原文と訳で示します。",
 "開発", "プライバシーと注意",
-"スクリプトは通信しません。会話はいつも通りエージェントの提供元に見えます。「詳しい解説」を開いた場合のみ、卦の6桁の番号が oracle-prediction.vercel.app に送られます。",
+"スクリプトは通信しません。会話はいつも通りエージェントの提供元に見えます。",
 "内省と娯楽のためのもので、医療・法律・金融の助言ではありません。", "ライセンス"]
 
 L["ko"] = ["한국어", "AI 에이전트와 함께하는 주역 점 게임.", "질문하고, 동전 세 개를 던지고, 괘를 함께 읽습니다.",
@@ -97,7 +97,7 @@ L["ko"] = ["한국어", "AI 에이전트와 함께하는 주역 점 게임.", "�
 "작동 방식", "마음속에 질문을 떠올립니다.", "동전 세 개를 여섯 번 던져 아래 효부터 괘를 만듭니다.", "동효가 있으면 지괘가 생기고, 주희의 방법으로 읽을 글을 정합니다.", "에이전트가 당신의 질문에 맞춰 설명합니다.",
 "언어", "스킬은 에이전트가 당신의 언어로 답하게 하며, 괘사와 효사는 한문 원문과 번역을 함께 보여 줍니다.",
 "개발", "개인정보와 한계",
-"스크립트는 네트워크를 사용하지 않습니다. 대화는 평소처럼 에이전트 제공사에게 보입니다. 전체 풀이 링크를 열 때만 괘의 여섯 자리 숫자가 oracle-prediction.vercel.app으로 전송됩니다.",
+"스크립트는 네트워크를 사용하지 않습니다. 대화는 평소처럼 에이전트 제공사에게 보입니다.",
 "성찰과 재미를 위한 것이며 의료, 법률, 금융 조언이 아닙니다.", "라이선스"]
 
 L["es"] = ["Español", "El juego del oráculo del I Ching para tu agente de IA.", "Haz una pregunta, lanza tres monedas y lean juntos el hexagrama.",
@@ -116,7 +116,7 @@ L["es"] = ["Español", "El juego del oráculo del I Ching para tu agente de IA."
 "Las líneas móviles dan un segundo hexagrama y la regla de Zhu Xi decide qué textos leer.", "Tu agente los explica según tu pregunta.",
 "Idiomas", "La skill pide al agente responder en tu idioma, con los textos originales en chino y su traducción.",
 "Desarrollo", "Privacidad y límites",
-"El script no usa la red. El proveedor de tu agente ve el chat como siempre. Solo si abres la lectura completa se envían los seis dígitos de la tirada a oracle-prediction.vercel.app.",
+"El script no usa la red. El proveedor de tu agente ve el chat como siempre.",
 "Para reflexionar y entretenerse; no es consejo médico, legal ni financiero.", "Licencia"]
 
 L["fr"] = ["Français", "Le jeu-oracle du Yi Jing pour votre agent IA.", "Posez une question, lancez trois pièces et lisez ensemble l’hexagramme.",
@@ -135,7 +135,7 @@ L["fr"] = ["Français", "Le jeu-oracle du Yi Jing pour votre agent IA.", "Posez 
 "Les traits mutants donnent un second hexagramme, et la règle de Zhu Xi désigne les textes à lire.", "Votre agent les explique au regard de votre question.",
 "Langues", "La skill demande à l’agent de répondre dans votre langue, avec les textes chinois d’origine et leur traduction.",
 "Développement", "Confidentialité et limites",
-"Le script n’utilise pas le réseau. Le fournisseur de votre agent voit la conversation comme d’habitude. Les six chiffres du tirage ne sont envoyés à oracle-prediction.vercel.app que si vous ouvrez la lecture complète.",
+"Le script n’utilise pas le réseau. Le fournisseur de votre agent voit la conversation comme d’habitude.",
 "Pour la réflexion et le divertissement ; pas un avis médical, juridique ou financier.", "Licence"]
 
 L["de"] = ["Deutsch", "Das I-Ging-Orakelspiel für deinen KI-Agenten.", "Stell eine Frage, wirf drei Münzen und lest das Hexagramm gemeinsam.",
@@ -154,7 +154,7 @@ L["de"] = ["Deutsch", "Das I-Ging-Orakelspiel für deinen KI-Agenten.", "Stell e
 "Wandelnde Linien ergeben ein zweites Hexagramm, und Zhu Xis Regel bestimmt, welche Texte zu lesen sind.", "Dein Agent erklärt sie mit Blick auf deine Frage.",
 "Sprachen", "Der Skill weist den Agenten an, in deiner Sprache zu antworten, mit chinesischem Originaltext und Übersetzung.",
 "Entwicklung", "Datenschutz und Grenzen",
-"Das Skript nutzt kein Netzwerk. Der Anbieter deines Agenten sieht den Chat wie gewohnt. Nur wenn du die ganze Deutung öffnest, gehen die sechs Ziffern des Wurfs an oracle-prediction.vercel.app.",
+"Das Skript nutzt kein Netzwerk. Der Anbieter deines Agenten sieht den Chat wie gewohnt.",
 "Zum Nachdenken und zur Unterhaltung, keine medizinische, rechtliche oder finanzielle Beratung.", "Lizenz"]
 
 L["pt-BR"] = ["Português (Brasil)", "O jogo do oráculo I Ching para o seu agente de IA.", "Faça uma pergunta, jogue três moedas e leiam juntos o hexagrama.",
@@ -173,7 +173,7 @@ L["pt-BR"] = ["Português (Brasil)", "O jogo do oráculo I Ching para o seu agen
 "Linhas mutantes geram um segundo hexagrama, e a regra de Zhu Xi define quais textos ler.", "O agente os explica de acordo com a sua pergunta.",
 "Idiomas", "A skill pede que o agente responda no seu idioma, mantendo o chinês original com tradução.",
 "Desenvolvimento", "Privacidade e limites",
-"O script não usa a rede. O provedor do seu agente vê o chat como de costume. Somente se você abrir a leitura completa os seis dígitos do lance são enviados a oracle-prediction.vercel.app.",
+"O script não usa a rede. O provedor do seu agente vê o chat como de costume.",
 "Para reflexão e diversão; não é orientação médica, jurídica ou financeira.", "Licença"]
 
 L["vi"] = ["Tiếng Việt", "Trò chơi gieo quẻ Kinh Dịch cho trợ lý AI của bạn.", "Đặt câu hỏi, gieo ba đồng xu và cùng đọc quẻ.",
@@ -192,22 +192,10 @@ L["vi"] = ["Tiếng Việt", "Trò chơi gieo quẻ Kinh Dịch cho trợ lý AI
 "Hào động tạo ra quẻ biến, và quy tắc của Chu Hy chọn lời cần đọc.", "Trợ lý giải thích theo câu hỏi của bạn.",
 "Ngôn ngữ", "Skill yêu cầu trợ lý trả lời bằng ngôn ngữ của bạn, giữ nguyên văn chữ Hán kèm bản dịch.",
 "Phát triển", "Quyền riêng tư và giới hạn",
-"Script không dùng mạng. Nhà cung cấp trợ lý vẫn thấy cuộc trò chuyện như thường lệ. Chỉ khi bạn mở luận giải đầy đủ, sáu chữ số của quẻ mới được gửi tới oracle-prediction.vercel.app.",
+"Script không dùng mạng. Nhà cung cấp trợ lý vẫn thấy cuộc trò chuyện như thường lệ.",
 "Để suy ngẫm và giải trí, không phải tư vấn y tế, pháp lý hay tài chính.", "Giấy phép"]
 
-# Appended to the "privacy" and "send_link" strings above.
-LOGGED = {
-    "en": "That site shows the reading and logs the visit with the cast.",
-    "zh-TW": "該網站會顯示解讀，並連同卦碼記錄這次造訪。",
-    "zh-CN": "该网站会显示解读，并连同卦码记录这次访问。",
-    "ja": "そのサイトは解釈を表示し、卦コードとともにアクセスを記録します。",
-    "ko": "해당 사이트는 풀이를 보여 주고 괘 코드와 함께 방문을 기록합니다.",
-    "es": "Ese sitio muestra la lectura y registra la visita junto con el hexagrama.",
-    "fr": "Ce site affiche la lecture et enregistre la visite avec le tirage.",
-    "de": "Die Seite zeigt die Deutung und protokolliert den Aufruf samt Wurf.",
-    "pt-BR": "O site mostra a leitura e registra a visita com o hexagrama.",
-    "vi": "Trang đó hiển thị lời giải và ghi lại lượt truy cập kèm mã quẻ.",
-}
+# Appended to the "send_link" strings above.
 SPACE = {
     "en": "To keep the game as an app too, add: and create a space for it.",
     "zh-TW": "若也想保留成應用，加上一句：並為它建立一個空間。",
@@ -233,7 +221,6 @@ NOTE = {
     "vi": "Giao diện minh họa. Trợ lý sẽ tự thiết kế dựa trên SKILL.md.",
 }
 for code, strings in L.items():
-    strings[KEYS.index("privacy")] += " " + LOGGED[code]
     strings[KEYS.index("send_link")] += ". " + SPACE[code]
     strings[KEYS.index("watch_note")] = NOTE[code]
 

@@ -85,7 +85,7 @@ python3 scripts/cast.py --test
 
 ## Privacy and limits
 
-The script makes no network requests. Your agent's provider sees your chat as usual. The full-reading link sends only the six digits of the cast to oracle-prediction.vercel.app, and only if you open it. That site shows the reading and logs the visit with the cast.
+The script makes no network requests. Your agent's provider sees your chat as usual.
 
 **For reflection and entertainment, not medical, legal or financial advice.**
 

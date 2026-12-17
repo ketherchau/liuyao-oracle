@@ -85,7 +85,7 @@ Design the look yourself to suit your platform. The behaviour and content below 
 1. Question: 「心中有疑問？默念你的問題。」, an optional text box, a begin button. Nothing is cast yet.
 2. Toss: three coins (字 / 背), one button per toss, a counter (n of 6), an optional "toss all six". Lines appear from the bottom up: yang a solid bar, yin a broken bar, moving lines marked ○ (9) or × (6). Coins come from a secure random source (`crypto.getRandomValues` or `secrets`). No undo and no re-toss of a line.
 3. Result, top to bottom: number, name, keyword; the hexagram; 卦辭 and 大象; moving lines and 之卦; each focus text in Chinese with its meaning, 主 first; summary (when there are moving lines) and advice; the note that this is for reflection, not professional advice.
-4. Actions: copy the cast back to chat (`Cast <code>. Question: … Explain this reading; do not cast again.`), a full-reading link `https://oracle-prediction.vercel.app/reading/<code>?src=skill` with the Turn 4 disclosure beside it, and "ask another question".
+4. Actions: copy the cast back to chat (`Cast <code>. Question: … Explain this reading; do not cast again.`), and "ask another question".
 
 **Behaviour**
 
@@ -129,7 +129,7 @@ The 本卦 summary and advice, then the `focus` texts (主 first) and why that r
 
 ## Turn 4: your explanation
 
-About 150 characters of Chinese (or 100 words) tying the focus texts to their question, with one practical next step. Offer the `full_reading_url` and a new question. With the link, always say in their language: opening it sends the six digits of the cast to oracle-prediction.vercel.app, which shows the reading and logs the visit with the cast; your question is not sent.
+About 150 characters of Chinese (or 100 words) tying the focus texts to their question, with one practical next step. Offer a new question.
 
 ## Rules
 

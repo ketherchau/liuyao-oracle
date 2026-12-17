@@ -85,7 +85,7 @@ python3 scripts/cast.py --test
 
 ## Confidentialité et limites
 
-Le script n’utilise pas le réseau. Le fournisseur de votre agent voit la conversation comme d’habitude. Les six chiffres du tirage ne sont envoyés à oracle-prediction.vercel.app que si vous ouvrez la lecture complète. Ce site affiche la lecture et enregistre la visite avec le tirage.
+Le script n’utilise pas le réseau. Le fournisseur de votre agent voit la conversation comme d’habitude.
 
 **Pour la réflexion et le divertissement ; pas un avis médical, juridique ou financier.**
 

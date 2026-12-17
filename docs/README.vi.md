@@ -85,7 +85,7 @@ python3 scripts/cast.py --test
 
 ## Quyền riêng tư và giới hạn
 
-Script không dùng mạng. Nhà cung cấp trợ lý vẫn thấy cuộc trò chuyện như thường lệ. Chỉ khi bạn mở luận giải đầy đủ, sáu chữ số của quẻ mới được gửi tới oracle-prediction.vercel.app. Trang đó hiển thị lời giải và ghi lại lượt truy cập kèm mã quẻ.
+Script không dùng mạng. Nhà cung cấp trợ lý vẫn thấy cuộc trò chuyện như thường lệ.
 
 **Để suy ngẫm và giải trí, không phải tư vấn y tế, pháp lý hay tài chính.**
 
