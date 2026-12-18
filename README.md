@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/media/hero.jpg" width="720" alt="The 六爻 oracle game for your AI agent."></p>
+
 <h1 align="center">六爻 Oracle</h1>
 
 <p align="center">
@@ -13,45 +15,30 @@
   <a href="docs/README.vi.md">Tiếng Việt</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-d9a441" alt="Agent Skill">
-  <img src="https://img.shields.io/badge/hexagrams-64-c8442f" alt="64 hexagrams">
-  <img src="https://img.shields.io/badge/python-standard%20library-brightgreen" alt="Python standard library only">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-lightgrey" alt="MIT-0 license"></a>
-</p>
-
 <p align="center"><b>The 六爻 oracle game for your AI agent.</b></p>
 
 <p align="center">Ask a question. Toss three coins. Read the hexagram together.</p>
 
-<p align="center"><img src="docs/media/hero.jpg" width="800" alt="The 六爻 oracle game for your AI agent."></p>
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="SKILL.md">The skill</a> ·
+  <a href="#privacy">Privacy</a> ·
+  <a href="LICENSE">MIT-0</a>
+</p>
+
+<p align="center"><a href="docs/media/demo.mp4"><img src="docs/media/demo.gif" width="720" alt="Watch it"></a></p>
+
+<p align="center"><sub>An example interface. Your agent designs its own from SKILL.md.</sub></p>
 
 六爻 Oracle is an agent skill: install it once, then say you want a reading. Your agent runs the game in an app window, a card or plain chat, in your language. All 64 卦辭, 384 爻辭 and 用九/用六 are included. No account, server or API key.
 
-## Four ways to play
+## Why 六爻 Oracle?
 
-| Way | Best for | What you get |
-|---|---|---|
-| **App or space** | Agents with artifacts, canvas or built-in apps | `SKILL.md` |
-| **Chat cards** | Any chat | `SKILL.md` |
-| **Image or page** | Agents that run code and share files | `cast.py --svg` |
-| **Terminal** | Coding agents and scripts | `python3 scripts/cast.py` |
+- **No app to install.** It runs in any agent chat that can load a skill: Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor and more.
+- **No server, account or AI on our side.** A small standard-library script casts the coins; your agent does the talking, the interface and the translating.
+- **Faithful to the classic.** All 64 卦辭, 384 爻辭 and 用九/用六, 朱熹's rule for moving lines, and one cast per question (一事不二占).
 
-## Watch it
-
-<p align="center"><a href="docs/media/demo.mp4"><img src="docs/media/demo.gif" width="800" alt="Watch it"></a></p>
-
-An example interface. Your agent designs its own from SKILL.md.
-
-## What you can ask
-
-| You say | You get |
-|---|---|
-| “Play the 六爻 oracle” | A guided game from question to reading |
-| “Should I take the new job?” | A cast and the lines that apply to it |
-| “Here are my coin tosses: 7 8 9 7 8 6” | A reading of your own tosses |
-| “Show it as an image” | A hexagram card to save or share |
-
+<a id="quick-start"></a>
 ## Install
 
 | App | How |
@@ -64,7 +51,31 @@ An example interface. Your agent designs its own from SKILL.md.
 
 App menus change. The Claude steps follow Anthropic's documentation; we have not yet tested the other apps ourselves.
 
+Or paste this once:
+
+```text
+Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.
+```
+
 Then say: **“Play the 六爻 oracle”**
+
+## What you can ask
+
+| You say | You get |
+|---|---|
+| “Play the 六爻 oracle” | A guided game from question to reading |
+| “Should I take the new job?” | A cast and the lines that apply to it |
+| “Here are my coin tosses: 7 8 9 7 8 6” | A reading of your own tosses |
+| “Show it as an image” | A hexagram card to save or share |
+
+## Four ways to play
+
+| Way | Best for | What you get |
+|---|---|---|
+| **App or space** | Agents with artifacts, canvas or built-in apps | `SKILL.md` |
+| **Chat cards** | Any chat | `SKILL.md` |
+| **Image or page** | Agents that run code and share files | `cast.py --svg` |
+| **Terminal** | Coding agents and scripts | `python3 scripts/cast.py` |
 
 ## How it works
 
@@ -83,6 +94,7 @@ The skill tells your agent to answer in your language, keeping 卦辭 and 爻辭
 python3 scripts/cast.py --test
 ```
 
+<a id="privacy"></a>
 ## Privacy and limits
 
 The script makes no network requests. Your agent's provider sees your chat as usual.
@@ -92,3 +104,7 @@ The script makes no network requests. Your agent's provider sees your chat as us
 ## License
 
 [MIT-0](LICENSE)
+
+---
+
+<p align="center"><sub>Banner made with <a href="https://gemini.google.com/">Gemini</a>, film made with <a href="https://github.com/heygen-com/hyperframes">HyperFrames</a>.</sub></p>

@@ -1,3 +1,5 @@
+<p align="center"><img src="media/hero.jpg" width="720" alt="AI 에이전트와 함께하는 주역 점 게임."></p>
+
 <h1 align="center">六爻 Oracle</h1>
 
 <p align="center">
@@ -13,45 +15,30 @@
   <a href="README.vi.md">Tiếng Việt</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-d9a441" alt="Agent Skill">
-  <img src="https://img.shields.io/badge/hexagrams-64-c8442f" alt="64 hexagrams">
-  <img src="https://img.shields.io/badge/python-standard%20library-brightgreen" alt="Python standard library only">
-  <a href="../LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-lightgrey" alt="MIT-0 license"></a>
-</p>
-
 <p align="center"><b>AI 에이전트와 함께하는 주역 점 게임.</b></p>
 
 <p align="center">질문하고, 동전 세 개를 던지고, 괘를 함께 읽습니다.</p>
 
-<p align="center"><img src="media/hero.jpg" width="800" alt="AI 에이전트와 함께하는 주역 점 게임."></p>
+<p align="center">
+  <a href="#quick-start">빠른 시작</a> ·
+  <a href="../SKILL.md">스킬 본문</a> ·
+  <a href="#privacy">개인정보</a> ·
+  <a href="../LICENSE">MIT-0</a>
+</p>
+
+<p align="center"><a href="media/demo.mp4"><img src="media/demo.gif" width="720" alt="미리 보기"></a></p>
+
+<p align="center"><sub>예시 화면입니다. 에이전트가 SKILL.md에 따라 직접 디자인합니다.</sub></p>
 
 六爻 Oracle은 에이전트 스킬입니다. 한 번 설치하면 점을 보고 싶다고 말하기만 하면 됩니다. 에이전트가 당신의 언어로 앱 창, 카드, 채팅 중 하나로 진행합니다. 64괘의 괘사, 384개 효사, 用九·用六을 담았습니다. 계정, 서버, API 키가 필요 없습니다.
 
-## 네 가지 방법
+## 왜 六爻 Oracle인가요?
 
-| 방법 | 적합한 환경 | 사용하는 것 |
-|---|---|---|
-| **앱 또는 공간** | artifact, canvas, 내장 앱이 있는 에이전트 | `SKILL.md` |
-| **채팅 카드** | 모든 채팅 | `SKILL.md` |
-| **이미지 또는 페이지** | 코드를 실행하고 파일을 공유하는 에이전트 | `cast.py --svg` |
-| **터미널** | 코딩 에이전트와 스크립트 | `python3 scripts/cast.py` |
+- **앱 설치가 필요 없습니다.** 스킬을 불러올 수 있는 에이전트 채팅이면 어디서나 동작합니다. Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor 등.
+- **우리 쪽에는 서버도 계정도 AI도 없습니다.** 표준 라이브러리만 쓰는 작은 스크립트가 동전을 던지고, 대화·화면·번역은 에이전트가 맡습니다.
+- **고전에 충실합니다.** 64괘의 괘사, 384개 효사, 用九·用六을 모두 담았고, 동효는 주희의 방법을 따르며, 한 가지 일에 한 번만 점칩니다(一事不二占).
 
-## 미리 보기
-
-<p align="center"><a href="media/demo.mp4"><img src="media/demo.gif" width="800" alt="미리 보기"></a></p>
-
-예시 화면입니다. 에이전트가 SKILL.md에 따라 직접 디자인합니다.
-
-## 물어볼 수 있는 것
-
-| 이렇게 말하면 | 이렇게 답합니다 |
-|---|---|
-| “육효 점 게임 하자” | 질문부터 풀이까지 안내하는 게임 |
-| “새 직장을 받아들여야 할까?” | 괘와 읽어야 할 효사 |
-| “내가 던진 결과는 7 8 9 7 8 6” | 직접 던진 결과의 풀이 |
-| “이미지로 보여 줘” | 저장하고 공유할 수 있는 괘 카드 |
-
+<a id="quick-start"></a>
 ## 설치
 
 | App | 방법 |
@@ -64,7 +51,31 @@
 
 앱 메뉴는 바뀔 수 있습니다. Claude 절차는 Anthropic 문서를 따랐고, 다른 앱은 아직 직접 시험하지 않았습니다.
 
+또는 이것을 한 번 붙여 넣으세요:
+
+```text
+Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.
+```
+
 그런 다음 말하세요: **“육효 점 게임 하자”**
+
+## 물어볼 수 있는 것
+
+| 이렇게 말하면 | 이렇게 답합니다 |
+|---|---|
+| “육효 점 게임 하자” | 질문부터 풀이까지 안내하는 게임 |
+| “새 직장을 받아들여야 할까?” | 괘와 읽어야 할 효사 |
+| “내가 던진 결과는 7 8 9 7 8 6” | 직접 던진 결과의 풀이 |
+| “이미지로 보여 줘” | 저장하고 공유할 수 있는 괘 카드 |
+
+## 네 가지 방법
+
+| 방법 | 적합한 환경 | 사용하는 것 |
+|---|---|---|
+| **앱 또는 공간** | artifact, canvas, 내장 앱이 있는 에이전트 | `SKILL.md` |
+| **채팅 카드** | 모든 채팅 | `SKILL.md` |
+| **이미지 또는 페이지** | 코드를 실행하고 파일을 공유하는 에이전트 | `cast.py --svg` |
+| **터미널** | 코딩 에이전트와 스크립트 | `python3 scripts/cast.py` |
 
 ## 작동 방식
 
@@ -83,6 +94,7 @@
 python3 scripts/cast.py --test
 ```
 
+<a id="privacy"></a>
 ## 개인정보와 한계
 
 스크립트는 네트워크를 사용하지 않습니다. 대화는 평소처럼 에이전트 제공사에게 보입니다.
@@ -92,3 +104,7 @@ python3 scripts/cast.py --test
 ## 라이선스
 
 [MIT-0](../LICENSE)
+
+---
+
+<p align="center"><sub>배너는 <a href="https://gemini.google.com/">Gemini</a>, 영상은 <a href="https://github.com/heygen-com/hyperframes">HyperFrames</a>로 만들었습니다.</sub></p>

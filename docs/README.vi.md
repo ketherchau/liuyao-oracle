@@ -1,3 +1,5 @@
+<p align="center"><img src="media/hero.jpg" width="720" alt="Trò chơi gieo quẻ Kinh Dịch cho trợ lý AI của bạn."></p>
+
 <h1 align="center">六爻 Oracle</h1>
 
 <p align="center">
@@ -13,45 +15,30 @@
   <b>Tiếng Việt</b>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-d9a441" alt="Agent Skill">
-  <img src="https://img.shields.io/badge/hexagrams-64-c8442f" alt="64 hexagrams">
-  <img src="https://img.shields.io/badge/python-standard%20library-brightgreen" alt="Python standard library only">
-  <a href="../LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-lightgrey" alt="MIT-0 license"></a>
-</p>
-
 <p align="center"><b>Trò chơi gieo quẻ Kinh Dịch cho trợ lý AI của bạn.</b></p>
 
 <p align="center">Đặt câu hỏi, gieo ba đồng xu và cùng đọc quẻ.</p>
 
-<p align="center"><img src="media/hero.jpg" width="800" alt="Trò chơi gieo quẻ Kinh Dịch cho trợ lý AI của bạn."></p>
+<p align="center">
+  <a href="#quick-start">Bắt đầu nhanh</a> ·
+  <a href="../SKILL.md">Skill</a> ·
+  <a href="#privacy">Quyền riêng tư</a> ·
+  <a href="../LICENSE">MIT-0</a>
+</p>
+
+<p align="center"><a href="media/demo.mp4"><img src="media/demo.gif" width="720" alt="Xem thử"></a></p>
+
+<p align="center"><sub>Giao diện minh họa. Trợ lý sẽ tự thiết kế dựa trên SKILL.md.</sub></p>
 
 六爻 Oracle là một agent skill: cài một lần rồi chỉ cần nói bạn muốn gieo quẻ. Trợ lý dẫn trò chơi bằng cửa sổ ứng dụng, thẻ hoặc văn bản, bằng ngôn ngữ của bạn. Có đủ 64 quái từ, 384 hào từ và 用九/用六. Không cần tài khoản, máy chủ hay khóa API.
 
-## Bốn cách chơi
+## Vì sao chọn 六爻 Oracle?
 
-| Cách | Phù hợp với | Dùng gì |
-|---|---|---|
-| **Ứng dụng hoặc không gian** | Trợ lý có artifact, canvas hoặc ứng dụng tích hợp | `SKILL.md` |
-| **Thẻ trong khung chat** | Mọi khung chat | `SKILL.md` |
-| **Ảnh hoặc trang** | Trợ lý chạy được mã và chia sẻ tệp | `cast.py --svg` |
-| **Terminal** | Trợ lý lập trình và script | `python3 scripts/cast.py` |
+- **Không cần cài ứng dụng.** Chạy trong mọi cuộc trò chuyện với trợ lý có thể nạp skill: Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor và hơn nữa.
+- **Phía chúng tôi không có máy chủ, tài khoản hay AI.** Một script nhỏ chỉ dùng thư viện chuẩn gieo đồng xu; trợ lý của bạn lo trò chuyện, giao diện và dịch thuật.
+- **Trung thành với kinh điển.** Đủ 64 quẻ từ, 384 hào từ và 用九/用六, quy tắc Chu Hy cho hào động, và mỗi câu hỏi chỉ gieo một lần (一事不二占).
 
-## Xem thử
-
-<p align="center"><a href="media/demo.mp4"><img src="media/demo.gif" width="800" alt="Xem thử"></a></p>
-
-Giao diện minh họa. Trợ lý sẽ tự thiết kế dựa trên SKILL.md.
-
-## Bạn có thể hỏi gì
-
-| Bạn nói | Bạn nhận được |
-|---|---|
-| “Chơi gieo quẻ 六爻” | Trò chơi dẫn từ câu hỏi đến lời giải |
-| “Tôi có nên nhận việc mới?” | Một quẻ và các hào cần đọc |
-| “Kết quả tôi gieo: 7 8 9 7 8 6” | Luận giải từ chính lần gieo của bạn |
-| “Hiển thị bằng ảnh” | Thẻ quẻ để lưu hoặc chia sẻ |
-
+<a id="quick-start"></a>
 ## Cài đặt
 
 | App | Cách làm |
@@ -64,7 +51,31 @@ Giao diện minh họa. Trợ lý sẽ tự thiết kế dựa trên SKILL.md.
 
 Menu của ứng dụng có thể thay đổi. Các bước cho Claude theo tài liệu của Anthropic; chúng tôi chưa tự thử các ứng dụng khác.
 
+Hoặc dán đoạn này một lần:
+
+```text
+Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.
+```
+
 Sau đó nói: **“Chơi gieo quẻ 六爻”**
+
+## Bạn có thể hỏi gì
+
+| Bạn nói | Bạn nhận được |
+|---|---|
+| “Chơi gieo quẻ 六爻” | Trò chơi dẫn từ câu hỏi đến lời giải |
+| “Tôi có nên nhận việc mới?” | Một quẻ và các hào cần đọc |
+| “Kết quả tôi gieo: 7 8 9 7 8 6” | Luận giải từ chính lần gieo của bạn |
+| “Hiển thị bằng ảnh” | Thẻ quẻ để lưu hoặc chia sẻ |
+
+## Bốn cách chơi
+
+| Cách | Phù hợp với | Dùng gì |
+|---|---|---|
+| **Ứng dụng hoặc không gian** | Trợ lý có artifact, canvas hoặc ứng dụng tích hợp | `SKILL.md` |
+| **Thẻ trong khung chat** | Mọi khung chat | `SKILL.md` |
+| **Ảnh hoặc trang** | Trợ lý chạy được mã và chia sẻ tệp | `cast.py --svg` |
+| **Terminal** | Trợ lý lập trình và script | `python3 scripts/cast.py` |
 
 ## Cách hoạt động
 
@@ -83,6 +94,7 @@ Skill yêu cầu trợ lý trả lời bằng ngôn ngữ của bạn, giữ ngu
 python3 scripts/cast.py --test
 ```
 
+<a id="privacy"></a>
 ## Quyền riêng tư và giới hạn
 
 Script không dùng mạng. Nhà cung cấp trợ lý vẫn thấy cuộc trò chuyện như thường lệ.
@@ -92,3 +104,7 @@ Script không dùng mạng. Nhà cung cấp trợ lý vẫn thấy cuộc trò c
 ## Giấy phép
 
 [MIT-0](../LICENSE)
+
+---
+
+<p align="center"><sub>Banner làm bằng <a href="https://gemini.google.com/">Gemini</a>, video làm bằng <a href="https://github.com/heygen-com/hyperframes">HyperFrames</a>.</sub></p>

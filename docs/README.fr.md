@@ -1,3 +1,5 @@
+<p align="center"><img src="media/hero.jpg" width="720" alt="Le jeu-oracle du Yi Jing pour votre agent IA."></p>
+
 <h1 align="center">六爻 Oracle</h1>
 
 <p align="center">
@@ -13,45 +15,30 @@
   <a href="README.vi.md">Tiếng Việt</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-d9a441" alt="Agent Skill">
-  <img src="https://img.shields.io/badge/hexagrams-64-c8442f" alt="64 hexagrams">
-  <img src="https://img.shields.io/badge/python-standard%20library-brightgreen" alt="Python standard library only">
-  <a href="../LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-lightgrey" alt="MIT-0 license"></a>
-</p>
-
 <p align="center"><b>Le jeu-oracle du Yi Jing pour votre agent IA.</b></p>
 
 <p align="center">Posez une question, lancez trois pièces et lisez ensemble l’hexagramme.</p>
 
-<p align="center"><img src="media/hero.jpg" width="800" alt="Le jeu-oracle du Yi Jing pour votre agent IA."></p>
+<p align="center">
+  <a href="#quick-start">Démarrage rapide</a> ·
+  <a href="../SKILL.md">La skill</a> ·
+  <a href="#privacy">Confidentialité</a> ·
+  <a href="../LICENSE">MIT-0</a>
+</p>
+
+<p align="center"><a href="media/demo.mp4"><img src="media/demo.gif" width="720" alt="Aperçu"></a></p>
+
+<p align="center"><sub>Une interface d’exemple. Votre agent conçoit la sienne à partir de SKILL.md.</sub></p>
 
 六爻 Oracle est une skill pour agents : installez-la une fois, puis demandez un tirage. Votre agent mène le jeu dans une fenêtre d’application, en cartes ou en texte, dans votre langue. Les 64 jugements, les 384 textes des traits et 用九/用六 sont inclus. Ni compte, ni serveur, ni clé d’API.
 
-## Quatre façons de jouer
+## Pourquoi 六爻 Oracle ?
 
-| Mode | Idéal pour | Ce qui est utilisé |
-|---|---|---|
-| **Application ou espace** | Agents avec artifacts, canvas ou applications intégrées | `SKILL.md` |
-| **Cartes dans le chat** | Tout chat | `SKILL.md` |
-| **Image ou page** | Agents qui exécutent du code et partagent des fichiers | `cast.py --svg` |
-| **Terminal** | Agents de code et scripts | `python3 scripts/cast.py` |
+- **Aucune appli à installer.** Il fonctionne dans tout chat d’agent qui charge des skills : Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor et d’autres.
+- **Ni serveur, ni compte, ni IA de notre côté.** Un petit script en bibliothèque standard lance les pièces ; votre agent assure la conversation, l’interface et la traduction.
+- **Fidèle au classique.** Les 64 jugements, les 384 textes des traits et 用九/用六, la règle de 朱熹 pour les traits mutants, et un seul tirage par question (一事不二占).
 
-## Aperçu
-
-<p align="center"><a href="media/demo.mp4"><img src="media/demo.gif" width="800" alt="Aperçu"></a></p>
-
-Une interface d’exemple. Votre agent conçoit la sienne à partir de SKILL.md.
-
-## Ce que vous pouvez demander
-
-| Vous dites | Vous obtenez |
-|---|---|
-| “Jouons à l’oracle 六爻” | Un jeu guidé de la question à la lecture |
-| “Dois-je accepter ce poste ?” | Un tirage et les traits à lire |
-| “Voici mes lancers : 7 8 9 7 8 6” | La lecture de vos propres lancers |
-| “Montre-le en image” | Une carte de l’hexagramme à garder ou partager |
-
+<a id="quick-start"></a>
 ## Installation
 
 | App | Comment |
@@ -64,7 +51,31 @@ Une interface d’exemple. Votre agent conçoit la sienne à partir de SKILL.md.
 
 Les menus évoluent. Les étapes Claude suivent la documentation d’Anthropic ; nous n’avons pas encore testé les autres applications.
 
+Ou collez ceci une fois :
+
+```text
+Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.
+```
+
 Puis dites: **“Jouons à l’oracle 六爻”**
+
+## Ce que vous pouvez demander
+
+| Vous dites | Vous obtenez |
+|---|---|
+| “Jouons à l’oracle 六爻” | Un jeu guidé de la question à la lecture |
+| “Dois-je accepter ce poste ?” | Un tirage et les traits à lire |
+| “Voici mes lancers : 7 8 9 7 8 6” | La lecture de vos propres lancers |
+| “Montre-le en image” | Une carte de l’hexagramme à garder ou partager |
+
+## Quatre façons de jouer
+
+| Mode | Idéal pour | Ce qui est utilisé |
+|---|---|---|
+| **Application ou espace** | Agents avec artifacts, canvas ou applications intégrées | `SKILL.md` |
+| **Cartes dans le chat** | Tout chat | `SKILL.md` |
+| **Image ou page** | Agents qui exécutent du code et partagent des fichiers | `cast.py --svg` |
+| **Terminal** | Agents de code et scripts | `python3 scripts/cast.py` |
 
 ## Fonctionnement
 
@@ -83,6 +94,7 @@ La skill demande à l’agent de répondre dans votre langue, avec les textes ch
 python3 scripts/cast.py --test
 ```
 
+<a id="privacy"></a>
 ## Confidentialité et limites
 
 Le script n’utilise pas le réseau. Le fournisseur de votre agent voit la conversation comme d’habitude.
@@ -92,3 +104,7 @@ Le script n’utilise pas le réseau. Le fournisseur de votre agent voit la conv
 ## Licence
 
 [MIT-0](../LICENSE)
+
+---
+
+<p align="center"><sub>Bannière créée avec <a href="https://gemini.google.com/">Gemini</a>, film créé avec <a href="https://github.com/heygen-com/hyperframes">HyperFrames</a>.</sub></p>

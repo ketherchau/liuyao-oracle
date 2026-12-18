@@ -9,7 +9,7 @@ KEYS = ("name tagline sub intro ways way best start app_way app_best chat_way ch
 
 # One list per language, in KEYS order.
 L = {}
-L["en"] = ["English", "The I Ching oracle game for your AI agent.", "Ask a question. Toss three coins. Read the hexagram together.",
+L["en"] = ["English", "The 六爻 oracle game for your AI agent.", "Ask a question. Toss three coins. Read the hexagram together.",
 "六爻 Oracle is an agent skill: install it once, then say you want a reading. Your agent runs the game in an app window, a card or plain chat, in your language. All 64 卦辭, 384 爻辭 and 用九/用六 are included. No account, server or API key.",
 "Four ways to play", "Way", "Best for", "What you get",
 "App or space", "Agents with artifacts, canvas or built-in apps", "Chat cards", "Any chat", "Image or page", "Agents that run code and share files", "Terminal", "Coding agents and scripts",
@@ -221,54 +221,55 @@ NOTE = {
     "vi": "Giao diện minh họa. Trợ lý sẽ tự thiết kế dựa trên SKILL.md.",
 }
 for code, strings in L.items():
-    strings[KEYS.index("send_link")] += ". " + SPACE[code]
+    strings[KEYS.index("send_link")] += ("。" if code in ("zh-TW", "zh-CN", "ja") else ". ") + SPACE[code]
     strings[KEYS.index("watch_note")] = NOTE[code]
 
-PAGE = """<h1 align="center">六爻 Oracle</h1>
+EXTRA_KEYS = ["nav_quick", "nav_skill", "nav_privacy", "why_title", "why1", "why2", "why3", "prompt_intro", "prompt", "credit"]
+EXTRA = {
+    "en": ["Quick start", "The skill", "Privacy", "Why 六爻 Oracle?", "**No app to install.** It runs in any agent chat that can load a skill: Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor and more.", "**No server, account or AI on our side.** A small standard-library script casts the coins; your agent does the talking, the interface and the translating.", "**Faithful to the classic.** All 64 卦辭, 384 爻辭 and 用九/用六, 朱熹's rule for moving lines, and one cast per question (一事不二占).", "Or paste this once:", "Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.", "Banner made with <a href=\"https://gemini.google.com/\">Gemini</a>, film made with <a href=\"https://github.com/heygen-com/hyperframes\">HyperFrames</a>."],
+    "zh-TW": ["快速開始", "Skill 本體", "隱私", "為什麼選六爻 Oracle？", "**不必安裝應用。** 任何能載入 skill 的助理聊天都能玩：Claude、ChatGPT、Grok、Muse、Claude Code、Codex、Cursor 等。", "**我們這邊沒有伺服器、帳號或 AI。** 一支只用標準函式庫的小腳本負責擲幣；對話、介面與翻譯都由你的助理完成。", "**忠於經典。** 64 卦卦辭、384 爻辭與用九、用六齊全，動爻依朱熹之法，一事一占（一事不二占）。", "或者貼上這一段：", "Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.", "橫幅圖由 <a href=\"https://gemini.google.com/\">Gemini</a> 製作，影片由 <a href=\"https://github.com/heygen-com/hyperframes\">HyperFrames</a> 製作。"],
+    "zh-CN": ["快速开始", "Skill 本体", "隐私", "为什么选六爻 Oracle？", "**无需安装应用。** 任何能加载 skill 的助手聊天都能玩：Claude、ChatGPT、Grok、Muse、Claude Code、Codex、Cursor 等。", "**我们这边没有服务器、账号或 AI。** 一个只用标准库的小脚本负责掷币；对话、界面与翻译都由你的助手完成。", "**忠于经典。** 64 卦卦辞、384 爻辞与用九、用六齐全，动爻依朱熹之法，一事一占（一事不二占）。", "或者粘贴这一段：", "Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.", "横幅图由 <a href=\"https://gemini.google.com/\">Gemini</a> 制作，视频由 <a href=\"https://github.com/heygen-com/hyperframes\">HyperFrames</a> 制作。"],
+    "ja": ["クイックスタート", "スキル本体", "プライバシー", "なぜ六爻 Oracle？", "**アプリのインストール不要。** スキルを読み込めるエージェントのチャットなら動きます。Claude、ChatGPT、Grok、Muse、Claude Code、Codex、Cursor など。", "**こちら側にサーバーもアカウントも AI もありません。** 標準ライブラリだけの小さなスクリプトが硬貨を投げ、会話・画面・翻訳はあなたのエージェントが担当します。", "**古典に忠実。** 64卦の卦辞、384の爻辞、用九・用六をすべて収録。変爻は朱熹の方法で、一事につき一占（一事不二占）。", "または、これを一度貼り付けます：", "Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.", "バナーは <a href=\"https://gemini.google.com/\">Gemini</a>、動画は <a href=\"https://github.com/heygen-com/hyperframes\">HyperFrames</a> で作成しました。"],
+    "ko": ["빠른 시작", "스킬 본문", "개인정보", "왜 六爻 Oracle인가요?", "**앱 설치가 필요 없습니다.** 스킬을 불러올 수 있는 에이전트 채팅이면 어디서나 동작합니다. Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor 등.", "**우리 쪽에는 서버도 계정도 AI도 없습니다.** 표준 라이브러리만 쓰는 작은 스크립트가 동전을 던지고, 대화·화면·번역은 에이전트가 맡습니다.", "**고전에 충실합니다.** 64괘의 괘사, 384개 효사, 用九·用六을 모두 담았고, 동효는 주희의 방법을 따르며, 한 가지 일에 한 번만 점칩니다(一事不二占).", "또는 이것을 한 번 붙여 넣으세요:", "Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.", "배너는 <a href=\"https://gemini.google.com/\">Gemini</a>, 영상은 <a href=\"https://github.com/heygen-com/hyperframes\">HyperFrames</a>로 만들었습니다."],
+    "es": ["Inicio rápido", "La skill", "Privacidad", "¿Por qué 六爻 Oracle?", "**Sin app que instalar.** Funciona en cualquier chat de agente que cargue skills: Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor y más.", "**Sin servidor, cuenta ni IA de nuestra parte.** Un pequeño script con la biblioteca estándar lanza las monedas; tu agente pone la conversación, la interfaz y la traducción.", "**Fiel al clásico.** Los 64 dictámenes, los 384 textos de las líneas y 用九/用六, la regla de 朱熹 para las líneas móviles y una sola tirada por pregunta (一事不二占).", "O pega esto una vez:", "Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.", "Banner hecho con <a href=\"https://gemini.google.com/\">Gemini</a>, vídeo hecho con <a href=\"https://github.com/heygen-com/hyperframes\">HyperFrames</a>."],
+    "fr": ["Démarrage rapide", "La skill", "Confidentialité", "Pourquoi 六爻 Oracle ?", "**Aucune appli à installer.** Il fonctionne dans tout chat d’agent qui charge des skills : Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor et d’autres.", "**Ni serveur, ni compte, ni IA de notre côté.** Un petit script en bibliothèque standard lance les pièces ; votre agent assure la conversation, l’interface et la traduction.", "**Fidèle au classique.** Les 64 jugements, les 384 textes des traits et 用九/用六, la règle de 朱熹 pour les traits mutants, et un seul tirage par question (一事不二占).", "Ou collez ceci une fois :", "Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.", "Bannière créée avec <a href=\"https://gemini.google.com/\">Gemini</a>, film créé avec <a href=\"https://github.com/heygen-com/hyperframes\">HyperFrames</a>."],
+    "de": ["Schnellstart", "Der Skill", "Datenschutz", "Warum 六爻 Oracle?", "**Keine App zu installieren.** Läuft in jedem Agenten-Chat, der Skills laden kann: Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor und mehr.", "**Auf unserer Seite kein Server, kein Konto, keine KI.** Ein kleines Skript mit der Standardbibliothek wirft die Münzen; Gespräch, Oberfläche und Übersetzung übernimmt dein Agent.", "**Treu zum Klassiker.** Alle 64 Urteile, 384 Linientexte und 用九/用六, 朱熹s Regel für wandelnde Linien und ein Wurf pro Frage (一事不二占).", "Oder füge einmalig dies ein:", "Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.", "Banner mit <a href=\"https://gemini.google.com/\">Gemini</a> erstellt, Film mit <a href=\"https://github.com/heygen-com/hyperframes\">HyperFrames</a>."],
+    "pt-BR": ["Início rápido", "A skill", "Privacidade", "Por que 六爻 Oracle?", "**Sem app para instalar.** Funciona em qualquer chat de agente que carregue skills: Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor e outros.", "**Sem servidor, conta ou IA do nosso lado.** Um pequeno script com a biblioteca padrão joga as moedas; seu agente cuida da conversa, da interface e da tradução.", "**Fiel ao clássico.** Os 64 julgamentos, os 384 textos das linhas e 用九/用六, a regra de 朱熹 para linhas mutantes e um único lance por pergunta (一事不二占).", "Ou cole isto uma vez:", "Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.", "Banner feito com <a href=\"https://gemini.google.com/\">Gemini</a>, vídeo feito com <a href=\"https://github.com/heygen-com/hyperframes\">HyperFrames</a>."],
+    "vi": ["Bắt đầu nhanh", "Skill", "Quyền riêng tư", "Vì sao chọn 六爻 Oracle?", "**Không cần cài ứng dụng.** Chạy trong mọi cuộc trò chuyện với trợ lý có thể nạp skill: Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor và hơn nữa.", "**Phía chúng tôi không có máy chủ, tài khoản hay AI.** Một script nhỏ chỉ dùng thư viện chuẩn gieo đồng xu; trợ lý của bạn lo trò chuyện, giao diện và dịch thuật.", "**Trung thành với kinh điển.** Đủ 64 quẻ từ, 384 hào từ và 用九/用六, quy tắc Chu Hy cho hào động, và mỗi câu hỏi chỉ gieo một lần (一事不二占).", "Hoặc dán đoạn này một lần:", "Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.", "Banner làm bằng <a href=\"https://gemini.google.com/\">Gemini</a>, video làm bằng <a href=\"https://github.com/heygen-com/hyperframes\">HyperFrames</a>."],
+}
+
+PAGE = """<p align="center"><img src="{media}hero.jpg" width="720" alt="{tagline}"></p>
+
+<h1 align="center">六爻 Oracle</h1>
 
 <p align="center">
 {switcher}
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Agent%20Skill-SKILL.md-d9a441" alt="Agent Skill">
-  <img src="https://img.shields.io/badge/hexagrams-64-c8442f" alt="64 hexagrams">
-  <img src="https://img.shields.io/badge/python-standard%20library-brightgreen" alt="Python standard library only">
-  <a href="{up}LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-lightgrey" alt="MIT-0 license"></a>
 </p>
 
 <p align="center"><b>{tagline}</b></p>
 
 <p align="center">{sub}</p>
 
-<p align="center"><img src="{media}hero.jpg" width="800" alt="{tagline}"></p>
+<p align="center">
+  <a href="#quick-start">{nav_quick}</a> ·
+  <a href="{up}SKILL.md">{nav_skill}</a> ·
+  <a href="#privacy">{nav_privacy}</a> ·
+  <a href="{up}LICENSE">MIT-0</a>
+</p>
+
+<p align="center"><a href="{media}demo.mp4"><img src="{media}demo.gif" width="720" alt="{watch}"></a></p>
+
+<p align="center"><sub>{watch_note}</sub></p>
 
 {intro}
 
-## {ways}
+## {why_title}
 
-| {way} | {best} | {start} |
-|---|---|---|
-| **{app_way}** | {app_best} | `SKILL.md` |
-| **{chat_way}** | {chat_best} | `SKILL.md` |
-| **{card_way}** | {card_best} | `cast.py --svg` |
-| **{code_way}** | {code_best} | `python3 scripts/cast.py` |
+- {why1}
+- {why2}
+- {why3}
 
-## {watch}
-
-<p align="center"><a href="{media}demo.mp4"><img src="{media}demo.gif" width="800" alt="{watch}"></a></p>
-
-{watch_note}
-
-## {ask}
-
-| {ask_say} | {ask_get} |
-|---|---|
-| “{q1}” | {a1} |
-| “{q2}” | {a2} |
-| “{q3}” | {a3} |
-| “{q4}” | {a4} |
-
+<a id="quick-start"></a>
 ## {install}
 
 | App | {how} |
@@ -281,7 +282,31 @@ PAGE = """<h1 align="center">六爻 Oracle</h1>
 
 {verified}
 
+{prompt_intro}
+
+```text
+{prompt}
+```
+
 {say}: **“{q1}”**
+
+## {ask}
+
+| {ask_say} | {ask_get} |
+|---|---|
+| “{q1}” | {a1} |
+| “{q2}” | {a2} |
+| “{q3}” | {a3} |
+| “{q4}” | {a4} |
+
+## {ways}
+
+| {way} | {best} | {start} |
+|---|---|---|
+| **{app_way}** | {app_best} | `SKILL.md` |
+| **{chat_way}** | {chat_best} | `SKILL.md` |
+| **{card_way}** | {card_best} | `cast.py --svg` |
+| **{code_way}** | {code_best} | `python3 scripts/cast.py` |
 
 ## {how_title}
 
@@ -300,6 +325,7 @@ PAGE = """<h1 align="center">六爻 Oracle</h1>
 python3 scripts/cast.py --test
 ```
 
+<a id="privacy"></a>
 ## {privacy_title}
 
 {privacy}
@@ -309,6 +335,10 @@ python3 scripts/cast.py --test
 ## {license}
 
 [MIT-0]({up}LICENSE)
+
+---
+
+<p align="center"><sub>{credit}</sub></p>
 """
 
 
@@ -326,6 +356,6 @@ for code, values in L.items():
         else:
             target = f"{up}README.md" if other == "en" else f"{'docs/' if code == 'en' else ''}README.{other}.md"
             links.append(f'  <a href="{target}">{v[0]}</a>')
-    words = dict(zip(KEYS, values))
+    words = {**dict(zip(KEYS, values)), **dict(zip(EXTRA_KEYS, EXTRA[code]))}
     path(code).write_text(PAGE.format(switcher=" ·\n".join(links), up=up, media=f"{up}docs/media/" if code == "en" else "media/", **words), "utf-8")
 print(f"wrote {len(L)} READMEs")
