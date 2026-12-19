@@ -22,6 +22,7 @@
 <p align="center">
   <a href="#quick-start">Bắt đầu nhanh</a> ·
   <a href="../SKILL.md">Skill</a> ·
+  <a href="#muse">Trên Muse</a> ·
   <a href="#privacy">Quyền riêng tư</a> ·
   <a href="../LICENSE">MIT-0</a>
 </p>
@@ -46,7 +47,7 @@
 | Claude | Tải zip từ Releases rồi vào Customize > Skills > + > Upload a skill (bật chạy mã) |
 | ChatGPT | Skills > Create > Upload from your computer (gói Business, Enterprise, Edu và tương tự) |
 | Grok | Skills > nhập tệp zip |
-| Muse | Gửi liên kết kho mã và yêu cầu cài skill. Muốn giữ thành ứng dụng, hãy thêm: và tạo một không gian cho nó. |
+| Muse | Dán một tin nhắn: [các bước bên dưới](#muse) |
 | Claude Code, Codex, Cursor và các công cụ khác | `npx skills add ketherchau/liuyao-oracle` |
 
 Menu của ứng dụng có thể thay đổi. Các bước cho Claude theo tài liệu của Anthropic; chúng tôi chưa tự thử các ứng dụng khác.
@@ -58,6 +59,49 @@ Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle
 ```
 
 Sau đó nói: **“Chơi gieo quẻ 六爻”**
+
+<a id="muse"></a>
+## Dùng trên Muse
+
+[Muse](https://muse.ai) là trợ lý AI cá nhân của Meta. Muse có thể cài skill từ liên kết GitHub và tạo một **không gian**, tức ứng dụng nhỏ trong Muse. Bạn không phải cài gì bằng tay.
+
+### 1. Cài skill
+
+Mở Muse và gửi:
+
+```text
+Review and install this skill, and create its interactive space: https://github.com/ketherchau/liuyao-oracle
+```
+
+1. **Xem xét trước:** tin nhắn yêu cầu Muse giải thích skill làm gì và chạy gì trước khi cài.
+2. **Cài và thử:** script chỉ dùng thư viện chuẩn của Python. Bạn có thể nhờ Muse chạy `python3 scripts/cast.py --test`.
+3. **Cần bạn đồng ý trước khi tạo không gian:** chỉ tạo khi bạn yêu cầu hoặc đồng ý. Bạn cũng có thể chơi trong khung chat trước.
+
+Hoặc từng bước:
+
+```text
+Review this skill first: https://github.com/ketherchau/liuyao-oracle
+Install it.
+Create a space for the 六爻 oracle.
+```
+
+### 2. Bắt đầu chơi
+
+- “Chơi gieo quẻ 六爻”
+- “Tôi có nên nhận việc mới?”
+- “Kết quả tôi gieo: 7 8 9 7 8 6”
+
+### 3. Không gian
+
+Muse tự thiết kế theo đặc tả trong `SKILL.md`: câu hỏi, sáu lần gieo xu, quẻ và lời giải.
+
+- Cài lại hay cập nhật nên dùng lại không gian đang có. Muốn gỡ, hãy nhờ Muse xóa; skill vẫn dùng được trong chat.
+- Để kiểm tra, nhờ Muse chạy các trường hợp đối chiếu trong `SKILL.md` trên không gian; kết quả phải khớp `cast.py`.
+
+### Khi có trục trặc
+
+- **Muse không tìm thấy skill:** dán lại liên kết GitHub và nói “cài skill này”.
+- **Không gian hiện hào hoặc lời khác với script:** yêu cầu dựng lại đúng theo `SKILL.md`.
 
 ## Bạn có thể hỏi gì
 

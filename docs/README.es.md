@@ -22,6 +22,7 @@
 <p align="center">
   <a href="#quick-start">Inicio rápido</a> ·
   <a href="../SKILL.md">La skill</a> ·
+  <a href="#muse">En Muse</a> ·
   <a href="#privacy">Privacidad</a> ·
   <a href="../LICENSE">MIT-0</a>
 </p>
@@ -46,7 +47,7 @@
 | Claude | Descarga el zip de Releases y ve a Customize > Skills > + > Upload a skill (con ejecución de código) |
 | ChatGPT | Skills > Create > Upload from your computer (planes Business, Enterprise, Edu y similares) |
 | Grok | Skills > importar el zip |
-| Muse | Envíale el enlace del repositorio y pídele que instale la skill. Para conservarlo como app, añade: y crea un espacio para ella. |
+| Muse | Pega un solo mensaje: [pasos abajo](#muse) |
 | Claude Code, Codex, Cursor y otros | `npx skills add ketherchau/liuyao-oracle` |
 
 Los menús cambian. Los pasos de Claude siguen la documentación de Anthropic; las otras apps aún no las hemos probado.
@@ -58,6 +59,49 @@ Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle
 ```
 
 Luego di: **“Juguemos al oráculo 六爻”**
+
+<a id="muse"></a>
+## Usarlo en Muse
+
+[Muse](https://muse.ai) es el agente personal de IA de Meta. Puede instalar una skill desde un enlace de GitHub y crear un **espacio**, una pequeña app dentro de Muse. No hay nada que instalar a mano.
+
+### 1. Instalar la skill
+
+Abre Muse y envía:
+
+```text
+Review and install this skill, and create its interactive space: https://github.com/ketherchau/liuyao-oracle
+```
+
+1. **Primero revisar:** el mensaje pide a Muse que explique qué hace la skill y qué ejecuta antes de instalarla.
+2. **Instalar y probar:** el script usa solo la biblioteca estándar de Python. Puedes pedir que ejecute `python3 scripts/cast.py --test`.
+3. **Tu sí antes del espacio:** solo se crea si lo pides o aceptas. También puedes empezar en el chat y pedirlo después.
+
+O paso a paso:
+
+```text
+Review this skill first: https://github.com/ketherchau/liuyao-oracle
+Install it.
+Create a space for the 六爻 oracle.
+```
+
+### 2. Empezar a jugar
+
+- “Juguemos al oráculo 六爻”
+- “¿Acepto el nuevo trabajo?”
+- “Mis tiradas son: 7 8 9 7 8 6”
+
+### 3. El espacio
+
+Muse lo diseña según la especificación de `SKILL.md`: tu pregunta, seis lanzamientos, el hexagrama y la lectura.
+
+- Al reinstalar o actualizar debe reutilizar tu espacio, no crear otro. Para quitarlo, pide a Muse que lo borre; la skill sigue funcionando en el chat.
+- Para comprobarlo, pide a Muse que pruebe los casos de `SKILL.md` en el espacio; deben coincidir con `cast.py`.
+
+### Si algo falla
+
+- **Muse no encuentra la skill:** pega de nuevo el enlace de GitHub y di «instala esta skill».
+- **El espacio muestra líneas o textos distintos del script:** pide que lo reconstruya siguiendo `SKILL.md` al pie de la letra.
 
 ## Qué puedes pedir
 

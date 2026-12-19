@@ -22,6 +22,7 @@
 <p align="center">
   <a href="#quick-start">Démarrage rapide</a> ·
   <a href="../SKILL.md">La skill</a> ·
+  <a href="#muse">Dans Muse</a> ·
   <a href="#privacy">Confidentialité</a> ·
   <a href="../LICENSE">MIT-0</a>
 </p>
@@ -46,7 +47,7 @@
 | Claude | Téléchargez le zip dans Releases puis Customize > Skills > + > Upload a skill (exécution de code activée) |
 | ChatGPT | Skills > Create > Upload from your computer (offres Business, Enterprise, Edu et similaires) |
 | Grok | Skills > importer le zip |
-| Muse | Envoyez-lui le lien du dépôt et demandez d’installer la skill. Pour le garder aussi comme appli, ajoutez : et crée un espace pour ce jeu. |
+| Muse | Collez un seul message : [étapes ci-dessous](#muse) |
 | Claude Code, Codex, Cursor et autres | `npx skills add ketherchau/liuyao-oracle` |
 
 Les menus évoluent. Les étapes Claude suivent la documentation d’Anthropic ; nous n’avons pas encore testé les autres applications.
@@ -58,6 +59,49 @@ Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle
 ```
 
 Puis dites: **“Jouons à l’oracle 六爻”**
+
+<a id="muse"></a>
+## L’utiliser dans Muse
+
+[Muse](https://muse.ai) est l’agent IA personnel de Meta. Il peut installer une skill depuis un lien GitHub et créer un **espace**, une petite appli dans Muse. Rien à installer à la main.
+
+### 1. Installer la skill
+
+Ouvrez Muse et envoyez :
+
+```text
+Review and install this skill, and create its interactive space: https://github.com/ketherchau/liuyao-oracle
+```
+
+1. **D’abord vérifier :** le message demande à Muse d’expliquer ce que fait la skill et ce qu’elle exécute avant de l’installer.
+2. **Installer et tester :** le script n’utilise que la bibliothèque standard de Python. Vous pouvez demander `python3 scripts/cast.py --test`.
+3. **Votre accord avant l’espace :** il n’est créé que si vous le demandez ou l’acceptez. Vous pouvez aussi commencer dans le chat.
+
+Ou étape par étape :
+
+```text
+Review this skill first: https://github.com/ketherchau/liuyao-oracle
+Install it.
+Create a space for the 六爻 oracle.
+```
+
+### 2. Jouer
+
+- “Jouons à l’oracle 六爻”
+- “Dois-je accepter ce poste ?”
+- “Voici mes lancers : 7 8 9 7 8 6”
+
+### 3. L’espace
+
+Muse le conçoit d’après la spécification de `SKILL.md` : votre question, six lancers, l’hexagramme et la lecture.
+
+- Une réinstallation ou mise à jour doit réutiliser votre espace, sans en créer un second. Pour le retirer, demandez à Muse de le supprimer ; la skill reste utilisable dans le chat.
+- Pour vérifier, demandez à Muse de passer les cas de contrôle de `SKILL.md` sur l’espace ; ils doivent concorder avec `cast.py`.
+
+### En cas de problème
+
+- **Muse ne trouve pas la skill :** recollez le lien GitHub et dites « installe cette skill ».
+- **L’espace affiche des traits ou des textes différents du script :** demandez de le reconstruire en suivant `SKILL.md` à la lettre.
 
 ## Ce que vous pouvez demander
 

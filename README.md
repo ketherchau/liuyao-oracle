@@ -22,6 +22,7 @@
 <p align="center">
   <a href="#quick-start">Quick start</a> ·
   <a href="SKILL.md">The skill</a> ·
+  <a href="#muse">In Muse</a> ·
   <a href="#privacy">Privacy</a> ·
   <a href="LICENSE">MIT-0</a>
 </p>
@@ -46,7 +47,7 @@
 | Claude | Download the zip from Releases, then Customize > Skills > + > Upload a skill (code execution on) |
 | ChatGPT | Skills > Create > Upload from your computer (Business, Enterprise, Edu and similar plans) |
 | Grok | Skills > import the zip |
-| Muse | Send it the repository link and say: install this skill. To keep the game as an app too, add: and create a space for it. |
+| Muse | Paste one message: [steps below](#muse) |
 | Claude Code, Codex, Cursor and others | `npx skills add ketherchau/liuyao-oracle` |
 
 App menus change. The Claude steps follow Anthropic's documentation; we have not yet tested the other apps ourselves.
@@ -58,6 +59,49 @@ Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle
 ```
 
 Then say: **“Play the 六爻 oracle”**
+
+<a id="muse"></a>
+## Using it in Muse
+
+[Muse](https://muse.ai) is Meta's personal AI agent. It can install a skill from a GitHub link and build a **space**, a small app inside Muse. You paste one message; there is nothing to install by hand.
+
+### 1. Install the skill
+
+Open Muse and send:
+
+```text
+Review and install this skill, and create its interactive space: https://github.com/ketherchau/liuyao-oracle
+```
+
+1. **Review first:** the message asks Muse to tell you what the skill does and what it runs before installing.
+2. **Install and test:** the script uses only Python's standard library. You can ask Muse to run `python3 scripts/cast.py --test`.
+3. **Your yes before the space:** it is only created if you ask or agree. You can also start in chat and ask for the space later.
+
+Or one step at a time:
+
+```text
+Review this skill first: https://github.com/ketherchau/liuyao-oracle
+Install it.
+Create a space for the 六爻 oracle.
+```
+
+### 2. Start playing
+
+- “Play the 六爻 oracle”
+- “Should I take the new job?”
+- “Here are my coin tosses: 7 8 9 7 8 6”
+
+### 3. The space
+
+Muse designs it from the spec in `SKILL.md`: your question, six coin tosses, the hexagram and the reading.
+
+- Reinstalling or updating should reuse the space you have, not make a second one. To remove it, ask Muse to delete the space; the skill keeps working in chat.
+- To check it, compare a result with `cast.py`: ask Muse to run the check cases in `SKILL.md` against the space.
+
+### If something is off
+
+- **Muse cannot find the skill:** paste the GitHub link again and say “install this skill”.
+- **The space shows different lines or text from the script:** tell Muse to rebuild it following `SKILL.md` exactly.
 
 ## What you can ask
 

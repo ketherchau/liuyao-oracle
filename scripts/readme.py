@@ -195,19 +195,6 @@ L["vi"] = ["Tiếng Việt", "Trò chơi gieo quẻ Kinh Dịch cho trợ lý AI
 "Script không dùng mạng. Nhà cung cấp trợ lý vẫn thấy cuộc trò chuyện như thường lệ.",
 "Để suy ngẫm và giải trí, không phải tư vấn y tế, pháp lý hay tài chính.", "Giấy phép"]
 
-# Appended to the "send_link" strings above.
-SPACE = {
-    "en": "To keep the game as an app too, add: and create a space for it.",
-    "zh-TW": "若也想保留成應用，加上一句：並為它建立一個空間。",
-    "zh-CN": "若也想保留为应用，加一句：并为它创建一个空间。",
-    "ja": "アプリとしても残すには「そのスペースも作って」と添えます。",
-    "ko": "앱으로도 남기려면 \"스페이스도 만들어 줘\"를 덧붙이세요.",
-    "es": "Para conservarlo como app, añade: y crea un espacio para ella.",
-    "fr": "Pour le garder aussi comme appli, ajoutez : et crée un espace pour ce jeu.",
-    "de": "Soll es auch als App bleiben, ergänze: und erstelle einen Space dafür.",
-    "pt-BR": "Para manter também como app, acrescente: e crie um espaço para ele.",
-    "vi": "Muốn giữ thành ứng dụng, hãy thêm: và tạo một không gian cho nó.",
-}
 NOTE = {
     "en": "An example interface. Your agent designs its own from SKILL.md.",
     "zh-TW": "示範介面。你的助理會依 SKILL.md 自行設計。",
@@ -221,7 +208,6 @@ NOTE = {
     "vi": "Giao diện minh họa. Trợ lý sẽ tự thiết kế dựa trên SKILL.md.",
 }
 for code, strings in L.items():
-    strings[KEYS.index("send_link")] += ("。" if code in ("zh-TW", "zh-CN", "ja") else ". ") + SPACE[code]
     strings[KEYS.index("watch_note")] = NOTE[code]
 
 EXTRA_KEYS = ["nav_quick", "nav_skill", "nav_privacy", "why_title", "why1", "why2", "why3", "prompt_intro", "prompt", "credit"]
@@ -236,6 +222,20 @@ EXTRA = {
     "de": ["Schnellstart", "Der Skill", "Datenschutz", "Warum 六爻 Oracle?", "**Keine App zu installieren.** Läuft in jedem Agenten-Chat, der Skills laden kann: Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor und mehr.", "**Auf unserer Seite kein Server, kein Konto, keine KI.** Ein kleines Skript mit der Standardbibliothek wirft die Münzen; Gespräch, Oberfläche und Übersetzung übernimmt dein Agent.", "**Treu zum Klassiker.** Alle 64 Urteile, 384 Linientexte und 用九/用六, 朱熹s Regel für wandelnde Linien und ein Wurf pro Frage (一事不二占).", "Oder füge einmalig dies ein:", "Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.", "Banner mit <a href=\"https://gemini.google.com/\">Gemini</a> erstellt, Film mit <a href=\"https://github.com/heygen-com/hyperframes\">HyperFrames</a>."],
     "pt-BR": ["Início rápido", "A skill", "Privacidade", "Por que 六爻 Oracle?", "**Sem app para instalar.** Funciona em qualquer chat de agente que carregue skills: Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor e outros.", "**Sem servidor, conta ou IA do nosso lado.** Um pequeno script com a biblioteca padrão joga as moedas; seu agente cuida da conversa, da interface e da tradução.", "**Fiel ao clássico.** Os 64 julgamentos, os 384 textos das linhas e 用九/用六, a regra de 朱熹 para linhas mutantes e um único lance por pergunta (一事不二占).", "Ou cole isto uma vez:", "Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.", "Banner feito com <a href=\"https://gemini.google.com/\">Gemini</a>, vídeo feito com <a href=\"https://github.com/heygen-com/hyperframes\">HyperFrames</a>."],
     "vi": ["Bắt đầu nhanh", "Skill", "Quyền riêng tư", "Vì sao chọn 六爻 Oracle?", "**Không cần cài ứng dụng.** Chạy trong mọi cuộc trò chuyện với trợ lý có thể nạp skill: Claude, ChatGPT, Grok, Muse, Claude Code, Codex, Cursor và hơn nữa.", "**Phía chúng tôi không có máy chủ, tài khoản hay AI.** Một script nhỏ chỉ dùng thư viện chuẩn gieo đồng xu; trợ lý của bạn lo trò chuyện, giao diện và dịch thuật.", "**Trung thành với kinh điển.** Đủ 64 quẻ từ, 384 hào từ và 用九/用六, quy tắc Chu Hy cho hào động, và mỗi câu hỏi chỉ gieo một lần (一事不二占).", "Hoặc dán đoạn này một lần:", "Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle, create a space for it if you can, then start a game.", "Banner làm bằng <a href=\"https://gemini.google.com/\">Gemini</a>, video làm bằng <a href=\"https://github.com/heygen-com/hyperframes\">HyperFrames</a>."],
+}
+
+MUSE_KEYS = ["nav_muse", "muse_row", "muse_title", "muse_intro", "muse_h1", "muse_one", "md1", "md2", "md3", "muse_split", "muse_h2", "muse_h3", "sp1", "sp2", "sp3", "muse_h4", "t1", "t2"]
+MUSE = {
+    "en": ["In Muse", "Paste one message: [steps below](#muse)", "Using it in Muse", "[Muse](https://muse.ai) is Meta's personal AI agent. It can install a skill from a GitHub link and build a **space**, a small app inside Muse. You paste one message; there is nothing to install by hand.", "1. Install the skill", "Open Muse and send:", "**Review first:** the message asks Muse to tell you what the skill does and what it runs before installing.", "**Install and test:** the script uses only Python's standard library. You can ask Muse to run `python3 scripts/cast.py --test`.", "**Your yes before the space:** it is only created if you ask or agree. You can also start in chat and ask for the space later.", "Or one step at a time:", "2. Start playing", "3. The space", "Muse designs it from the spec in `SKILL.md`: your question, six coin tosses, the hexagram and the reading.", "Reinstalling or updating should reuse the space you have, not make a second one. To remove it, ask Muse to delete the space; the skill keeps working in chat.", "To check it, compare a result with `cast.py`: ask Muse to run the check cases in `SKILL.md` against the space.", "If something is off", "**Muse cannot find the skill:** paste the GitHub link again and say “install this skill”.", "**The space shows different lines or text from the script:** tell Muse to rebuild it following `SKILL.md` exactly."],
+    "zh-TW": ["在 Muse 使用", "貼上一句話即可：[步驟見下](#muse)", "在 Muse 使用", "[Muse](https://muse.ai) 是 Meta 的個人 AI 助理。它能從 GitHub 連結安裝 skill，並建立**空間**（Muse 內的小應用）。你只需貼上一句話，不必手動安裝。", "1. 安裝 skill", "打開 Muse，傳送：", "**先審查：**這句話請 Muse 在安裝前先告訴你這個 skill 做什麼、會執行什麼。", "**安裝並測試：**腳本只用 Python 標準函式庫。可以請 Muse 執行 `python3 scripts/cast.py --test`。", "**建立空間前先經你同意：**只有你要求或同意時才建立。也可以先在聊天中玩，之後再要空間。", "或分步傳送：", "2. 開始玩", "3. 空間", "Muse 依 `SKILL.md` 的規格自行設計：提問、六次擲幣、卦象與解讀。", "重新安裝或更新時應沿用現有空間，不另建一個。要移除，請 Muse 刪除空間；聊天中仍可使用 skill。", "想核對的話，請 Muse 用 `SKILL.md` 的核對案例檢查空間，結果應與 `cast.py` 一致。", "遇到問題", "**Muse 找不到 skill：**再貼一次 GitHub 連結並說「安裝這個 skill」。", "**空間的爻或文字與腳本不同：**請 Muse 嚴格依照 `SKILL.md` 重建。"],
+    "zh-CN": ["在 Muse 使用", "粘贴一句话即可：[步骤见下](#muse)", "在 Muse 使用", "[Muse](https://muse.ai) 是 Meta 的个人 AI 助手。它能从 GitHub 链接安装 skill，并创建**空间**（Muse 内的小应用）。你只需粘贴一句话，无需手动安装。", "1. 安装 skill", "打开 Muse，发送：", "**先审查：**这句话请 Muse 在安装前先告诉你这个 skill 做什么、会运行什么。", "**安装并测试：**脚本只用 Python 标准库。可以请 Muse 运行 `python3 scripts/cast.py --test`。", "**创建空间前先经你同意：**只有你要求或同意时才创建。也可以先在聊天中玩，之后再要空间。", "或分步发送：", "2. 开始玩", "3. 空间", "Muse 按 `SKILL.md` 的规格自行设计：提问、六次掷币、卦象与解读。", "重新安装或更新时应沿用现有空间，不另建一个。要移除，请 Muse 删除空间；聊天中仍可使用 skill。", "想核对的话，请 Muse 用 `SKILL.md` 的核对案例检查空间，结果应与 `cast.py` 一致。", "遇到问题", "**Muse 找不到 skill：**再贴一次 GitHub 链接并说“安装这个 skill”。", "**空间的爻或文字与脚本不同：**请 Muse 严格按照 `SKILL.md` 重建。"],
+    "ja": ["Muse で使う", "メッセージを1つ貼るだけ：[手順は下](#muse)", "Muse で使う", "[Muse](https://muse.ai) は Meta のパーソナル AI エージェントです。GitHub のリンクからスキルを入れ、**スペース**（Muse 内の小さなアプリ）を作れます。手作業のインストールは不要です。", "1. スキルを入れる", "Muse を開いて送ります：", "**まず確認：**インストール前に、スキルの内容と実行するものを説明するよう頼んでいます。", "**インストールとテスト：**スクリプトは Python 標準ライブラリのみ。`python3 scripts/cast.py --test` の実行を頼めます。", "**スペースは同意してから：**頼むか同意した場合だけ作ります。先にチャットで遊んでもかまいません。", "一つずつ進める場合：", "2. 遊ぶ", "3. スペース", "Muse が `SKILL.md` の仕様に沿って作ります：問い、6回のコイン投げ、卦、解釈。", "再インストールや更新では既存のスペースを使い回し、二つ目は作りません。削除するには Muse に頼みます。スキルはチャットで引き続き使えます。", "確認するには、`SKILL.md` の確認ケースをスペースで試すよう頼みます。結果は `cast.py` と一致するはずです。", "うまくいかないとき", "**スキルが見つからない：**GitHub のリンクをもう一度貼り、「このスキルを入れて」と伝えます。", "**スペースの爻や文がスクリプトと違う：**`SKILL.md` どおりに作り直すよう頼みます。"],
+    "ko": ["Muse에서 사용", "메시지 하나만 붙여 넣기: [아래 단계](#muse)", "Muse에서 사용하기", "[Muse](https://muse.ai)는 Meta의 개인 AI 에이전트입니다. GitHub 링크로 스킬을 설치하고 **스페이스**(Muse 안의 작은 앱)를 만들 수 있습니다. 직접 설치할 것은 없습니다.", "1. 스킬 설치", "Muse를 열고 보내세요:", "**먼저 검토:** 설치 전에 스킬이 무엇을 하고 무엇을 실행하는지 알려 달라고 요청합니다.", "**설치와 테스트:** 스크립트는 Python 표준 라이브러리만 사용합니다. `python3 scripts/cast.py --test` 실행을 요청할 수 있습니다.", "**스페이스는 동의 후:** 요청하거나 동의할 때만 만듭니다. 먼저 채팅에서 즐겨도 됩니다.", "또는 한 단계씩:", "2. 시작하기", "3. 스페이스", "Muse가 `SKILL.md`의 사양에 따라 직접 디자인합니다: 질문, 동전 여섯 번 던지기, 괘, 풀이.", "다시 설치하거나 업데이트할 때는 기존 스페이스를 재사용해야 합니다. 없애려면 Muse에게 삭제를 요청하세요. 스킬은 채팅에서 계속 작동합니다.", "확인하려면 `SKILL.md`의 점검 사례를 스페이스에 적용해 달라고 하세요. 결과는 `cast.py`와 같아야 합니다.", "문제가 있을 때", "**스킬을 찾지 못하면:** GitHub 링크를 다시 붙여 넣고 “이 스킬을 설치해 줘”라고 하세요.", "**스페이스의 효나 글이 스크립트와 다르면:** `SKILL.md`를 그대로 따라 다시 만들라고 하세요."],
+    "es": ["En Muse", "Pega un solo mensaje: [pasos abajo](#muse)", "Usarlo en Muse", "[Muse](https://muse.ai) es el agente personal de IA de Meta. Puede instalar una skill desde un enlace de GitHub y crear un **espacio**, una pequeña app dentro de Muse. No hay nada que instalar a mano.", "1. Instalar la skill", "Abre Muse y envía:", "**Primero revisar:** el mensaje pide a Muse que explique qué hace la skill y qué ejecuta antes de instalarla.", "**Instalar y probar:** el script usa solo la biblioteca estándar de Python. Puedes pedir que ejecute `python3 scripts/cast.py --test`.", "**Tu sí antes del espacio:** solo se crea si lo pides o aceptas. También puedes empezar en el chat y pedirlo después.", "O paso a paso:", "2. Empezar a jugar", "3. El espacio", "Muse lo diseña según la especificación de `SKILL.md`: tu pregunta, seis lanzamientos, el hexagrama y la lectura.", "Al reinstalar o actualizar debe reutilizar tu espacio, no crear otro. Para quitarlo, pide a Muse que lo borre; la skill sigue funcionando en el chat.", "Para comprobarlo, pide a Muse que pruebe los casos de `SKILL.md` en el espacio; deben coincidir con `cast.py`.", "Si algo falla", "**Muse no encuentra la skill:** pega de nuevo el enlace de GitHub y di «instala esta skill».", "**El espacio muestra líneas o textos distintos del script:** pide que lo reconstruya siguiendo `SKILL.md` al pie de la letra."],
+    "fr": ["Dans Muse", "Collez un seul message : [étapes ci-dessous](#muse)", "L’utiliser dans Muse", "[Muse](https://muse.ai) est l’agent IA personnel de Meta. Il peut installer une skill depuis un lien GitHub et créer un **espace**, une petite appli dans Muse. Rien à installer à la main.", "1. Installer la skill", "Ouvrez Muse et envoyez :", "**D’abord vérifier :** le message demande à Muse d’expliquer ce que fait la skill et ce qu’elle exécute avant de l’installer.", "**Installer et tester :** le script n’utilise que la bibliothèque standard de Python. Vous pouvez demander `python3 scripts/cast.py --test`.", "**Votre accord avant l’espace :** il n’est créé que si vous le demandez ou l’acceptez. Vous pouvez aussi commencer dans le chat.", "Ou étape par étape :", "2. Jouer", "3. L’espace", "Muse le conçoit d’après la spécification de `SKILL.md` : votre question, six lancers, l’hexagramme et la lecture.", "Une réinstallation ou mise à jour doit réutiliser votre espace, sans en créer un second. Pour le retirer, demandez à Muse de le supprimer ; la skill reste utilisable dans le chat.", "Pour vérifier, demandez à Muse de passer les cas de contrôle de `SKILL.md` sur l’espace ; ils doivent concorder avec `cast.py`.", "En cas de problème", "**Muse ne trouve pas la skill :** recollez le lien GitHub et dites « installe cette skill ».", "**L’espace affiche des traits ou des textes différents du script :** demandez de le reconstruire en suivant `SKILL.md` à la lettre."],
+    "de": ["In Muse", "Eine Nachricht einfügen: [Schritte unten](#muse)", "Nutzung in Muse", "[Muse](https://muse.ai) ist Metas persönlicher KI-Agent. Er kann einen Skill über einen GitHub-Link installieren und einen **Space** bauen, eine kleine App in Muse. Von Hand ist nichts zu installieren.", "1. Skill installieren", "Öffne Muse und sende:", "**Erst prüfen:** Die Nachricht bittet Muse, vor der Installation zu erklären, was der Skill tut und was er ausführt.", "**Installieren und testen:** Das Skript nutzt nur die Python-Standardbibliothek. Du kannst `python3 scripts/cast.py --test` ausführen lassen.", "**Space nur mit deinem Ja:** Er wird nur auf Wunsch oder mit Zustimmung erstellt. Du kannst auch zuerst im Chat spielen.", "Oder Schritt für Schritt:", "2. Losspielen", "3. Der Space", "Muse gestaltet ihn nach der Vorgabe in `SKILL.md`: deine Frage, sechs Münzwürfe, das Hexagramm und die Deutung.", "Neuinstallation oder Update soll den vorhandenen Space weiterverwenden. Zum Entfernen bitte Muse, ihn zu löschen; der Skill funktioniert im Chat weiter.", "Zur Kontrolle lass Muse die Prüffälle aus `SKILL.md` am Space durchgehen; sie müssen zu `cast.py` passen.", "Wenn etwas nicht stimmt", "**Muse findet den Skill nicht:** Füge den GitHub-Link erneut ein und sage „installiere diesen Skill“.", "**Der Space zeigt andere Linien oder Texte als das Skript:** Lass ihn genau nach `SKILL.md` neu bauen."],
+    "pt-BR": ["No Muse", "Cole uma mensagem: [passos abaixo](#muse)", "Usando no Muse", "[Muse](https://muse.ai) é o agente pessoal de IA da Meta. Ele instala uma skill a partir de um link do GitHub e cria um **espaço**, um pequeno app dentro do Muse. Não há nada para instalar à mão.", "1. Instalar a skill", "Abra o Muse e envie:", "**Primeiro revisar:** a mensagem pede que o Muse explique o que a skill faz e o que executa antes de instalar.", "**Instalar e testar:** o script usa só a biblioteca padrão do Python. Você pode pedir `python3 scripts/cast.py --test`.", "**Seu sim antes do espaço:** ele só é criado se você pedir ou aceitar. Também dá para começar no chat.", "Ou um passo de cada vez:", "2. Começar a jogar", "3. O espaço", "O Muse o desenha conforme a especificação do `SKILL.md`: sua pergunta, seis lances, o hexagrama e a leitura.", "Reinstalar ou atualizar deve reaproveitar o espaço existente. Para remover, peça ao Muse que o apague; a skill continua funcionando no chat.", "Para conferir, peça ao Muse que rode os casos de verificação do `SKILL.md` no espaço; devem bater com o `cast.py`.", "Se algo der errado", "**O Muse não acha a skill:** cole o link do GitHub de novo e diga “instale esta skill”.", "**O espaço mostra linhas ou textos diferentes do script:** peça que o reconstrua seguindo o `SKILL.md` à risca."],
+    "vi": ["Trên Muse", "Dán một tin nhắn: [các bước bên dưới](#muse)", "Dùng trên Muse", "[Muse](https://muse.ai) là trợ lý AI cá nhân của Meta. Muse có thể cài skill từ liên kết GitHub và tạo một **không gian**, tức ứng dụng nhỏ trong Muse. Bạn không phải cài gì bằng tay.", "1. Cài skill", "Mở Muse và gửi:", "**Xem xét trước:** tin nhắn yêu cầu Muse giải thích skill làm gì và chạy gì trước khi cài.", "**Cài và thử:** script chỉ dùng thư viện chuẩn của Python. Bạn có thể nhờ Muse chạy `python3 scripts/cast.py --test`.", "**Cần bạn đồng ý trước khi tạo không gian:** chỉ tạo khi bạn yêu cầu hoặc đồng ý. Bạn cũng có thể chơi trong khung chat trước.", "Hoặc từng bước:", "2. Bắt đầu chơi", "3. Không gian", "Muse tự thiết kế theo đặc tả trong `SKILL.md`: câu hỏi, sáu lần gieo xu, quẻ và lời giải.", "Cài lại hay cập nhật nên dùng lại không gian đang có. Muốn gỡ, hãy nhờ Muse xóa; skill vẫn dùng được trong chat.", "Để kiểm tra, nhờ Muse chạy các trường hợp đối chiếu trong `SKILL.md` trên không gian; kết quả phải khớp `cast.py`.", "Khi có trục trặc", "**Muse không tìm thấy skill:** dán lại liên kết GitHub và nói “cài skill này”.", "**Không gian hiện hào hoặc lời khác với script:** yêu cầu dựng lại đúng theo `SKILL.md`."],
 }
 
 PAGE = """<p align="center"><img src="{media}hero.jpg" width="720" alt="{tagline}"></p>
@@ -253,6 +253,7 @@ PAGE = """<p align="center"><img src="{media}hero.jpg" width="720" alt="{tagline
 <p align="center">
   <a href="#quick-start">{nav_quick}</a> ·
   <a href="{up}SKILL.md">{nav_skill}</a> ·
+  <a href="#muse">{nav_muse}</a> ·
   <a href="#privacy">{nav_privacy}</a> ·
   <a href="{up}LICENSE">MIT-0</a>
 </p>
@@ -277,7 +278,7 @@ PAGE = """<p align="center"><img src="{media}hero.jpg" width="720" alt="{tagline
 | Claude | {upload} |
 | ChatGPT | {plans} |
 | Grok | {import_zip} |
-| Muse | {send_link} |
+| Muse | {muse_row} |
 | {copy_dir} | `npx skills add ketherchau/liuyao-oracle` |
 
 {verified}
@@ -289,6 +290,49 @@ PAGE = """<p align="center"><img src="{media}hero.jpg" width="720" alt="{tagline
 ```
 
 {say}: **“{q1}”**
+
+<a id="muse"></a>
+## {muse_title}
+
+{muse_intro}
+
+### {muse_h1}
+
+{muse_one}
+
+```text
+Review and install this skill, and create its interactive space: https://github.com/ketherchau/liuyao-oracle
+```
+
+1. {md1}
+2. {md2}
+3. {md3}
+
+{muse_split}
+
+```text
+Review this skill first: https://github.com/ketherchau/liuyao-oracle
+Install it.
+Create a space for the 六爻 oracle.
+```
+
+### {muse_h2}
+
+- “{q1}”
+- “{q2}”
+- “{q3}”
+
+### {muse_h3}
+
+{sp1}
+
+- {sp2}
+- {sp3}
+
+### {muse_h4}
+
+- {t1}
+- {t2}
 
 ## {ask}
 
@@ -356,6 +400,6 @@ for code, values in L.items():
         else:
             target = f"{up}README.md" if other == "en" else f"{'docs/' if code == 'en' else ''}README.{other}.md"
             links.append(f'  <a href="{target}">{v[0]}</a>')
-    words = {**dict(zip(KEYS, values)), **dict(zip(EXTRA_KEYS, EXTRA[code]))}
+    words = {**dict(zip(KEYS, values)), **dict(zip(EXTRA_KEYS, EXTRA[code])), **dict(zip(MUSE_KEYS, MUSE[code]))}
     path(code).write_text(PAGE.format(switcher=" ·\n".join(links), up=up, media=f"{up}docs/media/" if code == "en" else "media/", **words), "utf-8")
 print(f"wrote {len(L)} READMEs")

@@ -22,6 +22,7 @@
 <p align="center">
   <a href="#quick-start">빠른 시작</a> ·
   <a href="../SKILL.md">스킬 본문</a> ·
+  <a href="#muse">Muse에서 사용</a> ·
   <a href="#privacy">개인정보</a> ·
   <a href="../LICENSE">MIT-0</a>
 </p>
@@ -46,7 +47,7 @@
 | Claude | Releases에서 zip을 받고 Customize > Skills > + > Upload a skill (코드 실행 켜기) |
 | ChatGPT | Skills > Create > Upload from your computer (Business, Enterprise, Edu 등 요금제) |
 | Grok | Skills > zip 가져오기 |
-| Muse | 저장소 링크를 보내고 이 스킬을 설치해 달라고 하기. 앱으로도 남기려면 "스페이스도 만들어 줘"를 덧붙이세요. |
+| Muse | 메시지 하나만 붙여 넣기: [아래 단계](#muse) |
 | Claude Code, Codex, Cursor 등 | `npx skills add ketherchau/liuyao-oracle` |
 
 앱 메뉴는 바뀔 수 있습니다. Claude 절차는 Anthropic 문서를 따랐고, 다른 앱은 아직 직접 시험하지 않았습니다.
@@ -58,6 +59,49 @@ Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle
 ```
 
 그런 다음 말하세요: **“육효 점 게임 하자”**
+
+<a id="muse"></a>
+## Muse에서 사용하기
+
+[Muse](https://muse.ai)는 Meta의 개인 AI 에이전트입니다. GitHub 링크로 스킬을 설치하고 **스페이스**(Muse 안의 작은 앱)를 만들 수 있습니다. 직접 설치할 것은 없습니다.
+
+### 1. 스킬 설치
+
+Muse를 열고 보내세요:
+
+```text
+Review and install this skill, and create its interactive space: https://github.com/ketherchau/liuyao-oracle
+```
+
+1. **먼저 검토:** 설치 전에 스킬이 무엇을 하고 무엇을 실행하는지 알려 달라고 요청합니다.
+2. **설치와 테스트:** 스크립트는 Python 표준 라이브러리만 사용합니다. `python3 scripts/cast.py --test` 실행을 요청할 수 있습니다.
+3. **스페이스는 동의 후:** 요청하거나 동의할 때만 만듭니다. 먼저 채팅에서 즐겨도 됩니다.
+
+또는 한 단계씩:
+
+```text
+Review this skill first: https://github.com/ketherchau/liuyao-oracle
+Install it.
+Create a space for the 六爻 oracle.
+```
+
+### 2. 시작하기
+
+- “육효 점 게임 하자”
+- “새 직장을 받아들여야 할까?”
+- “내가 던진 결과는 7 8 9 7 8 6”
+
+### 3. 스페이스
+
+Muse가 `SKILL.md`의 사양에 따라 직접 디자인합니다: 질문, 동전 여섯 번 던지기, 괘, 풀이.
+
+- 다시 설치하거나 업데이트할 때는 기존 스페이스를 재사용해야 합니다. 없애려면 Muse에게 삭제를 요청하세요. 스킬은 채팅에서 계속 작동합니다.
+- 확인하려면 `SKILL.md`의 점검 사례를 스페이스에 적용해 달라고 하세요. 결과는 `cast.py`와 같아야 합니다.
+
+### 문제가 있을 때
+
+- **스킬을 찾지 못하면:** GitHub 링크를 다시 붙여 넣고 “이 스킬을 설치해 줘”라고 하세요.
+- **스페이스의 효나 글이 스크립트와 다르면:** `SKILL.md`를 그대로 따라 다시 만들라고 하세요.
 
 ## 물어볼 수 있는 것
 

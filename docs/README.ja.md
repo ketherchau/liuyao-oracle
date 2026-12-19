@@ -22,6 +22,7 @@
 <p align="center">
   <a href="#quick-start">クイックスタート</a> ·
   <a href="../SKILL.md">スキル本体</a> ·
+  <a href="#muse">Muse で使う</a> ·
   <a href="#privacy">プライバシー</a> ·
   <a href="../LICENSE">MIT-0</a>
 </p>
@@ -46,7 +47,7 @@
 | Claude | Releases から zip を入手し、Customize > Skills > + > Upload a skill（コード実行を有効に） |
 | ChatGPT | Skills > Create > Upload from your computer（Business、Enterprise、Edu などのプラン） |
 | Grok | Skills > zip を取り込む |
-| Muse | リポジトリの URL を送り、このスキルを入れてと頼む。アプリとしても残すには「そのスペースも作って」と添えます。 |
+| Muse | メッセージを1つ貼るだけ：[手順は下](#muse) |
 | Claude Code、Codex、Cursor など | `npx skills add ketherchau/liuyao-oracle` |
 
 各アプリのメニューは変わることがあります。Claude の手順は Anthropic の公式文書に基づきます。他のアプリは未検証です。
@@ -58,6 +59,49 @@ Install the 六爻 oracle skill from https://github.com/ketherchau/liuyao-oracle
 ```
 
 そして話しかけます: **“六爻占いで遊びたい”**
+
+<a id="muse"></a>
+## Muse で使う
+
+[Muse](https://muse.ai) は Meta のパーソナル AI エージェントです。GitHub のリンクからスキルを入れ、**スペース**（Muse 内の小さなアプリ）を作れます。手作業のインストールは不要です。
+
+### 1. スキルを入れる
+
+Muse を開いて送ります：
+
+```text
+Review and install this skill, and create its interactive space: https://github.com/ketherchau/liuyao-oracle
+```
+
+1. **まず確認：**インストール前に、スキルの内容と実行するものを説明するよう頼んでいます。
+2. **インストールとテスト：**スクリプトは Python 標準ライブラリのみ。`python3 scripts/cast.py --test` の実行を頼めます。
+3. **スペースは同意してから：**頼むか同意した場合だけ作ります。先にチャットで遊んでもかまいません。
+
+一つずつ進める場合：
+
+```text
+Review this skill first: https://github.com/ketherchau/liuyao-oracle
+Install it.
+Create a space for the 六爻 oracle.
+```
+
+### 2. 遊ぶ
+
+- “六爻占いで遊びたい”
+- “新しい仕事を受けるべき？”
+- “投げた結果は 7 8 9 7 8 6 です”
+
+### 3. スペース
+
+Muse が `SKILL.md` の仕様に沿って作ります：問い、6回のコイン投げ、卦、解釈。
+
+- 再インストールや更新では既存のスペースを使い回し、二つ目は作りません。削除するには Muse に頼みます。スキルはチャットで引き続き使えます。
+- 確認するには、`SKILL.md` の確認ケースをスペースで試すよう頼みます。結果は `cast.py` と一致するはずです。
+
+### うまくいかないとき
+
+- **スキルが見つからない：**GitHub のリンクをもう一度貼り、「このスキルを入れて」と伝えます。
+- **スペースの爻や文がスクリプトと違う：**`SKILL.md` どおりに作り直すよう頼みます。
 
 ## 聞けること
 
